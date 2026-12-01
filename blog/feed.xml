@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>The Corner | Future Champs</title>
+    <link>https://futurechampsgym.org/blog/</link>
+    <description>Seattle social-purpose boxing documentary and editorial dispatches from Future Champs.</description>
+    <language>en-us</language>
+    <item>
+      <title>Why We Document the Beginning</title>
+      <link>https://futurechampsgym.org/blog/post.html?slug=why-we-document-the-beginning</link>
+      <guid>https://futurechampsgym.org/blog/post.html?slug=why-we-document-the-beginning</guid>
+      <description>Most boxing media shows up after the highlight reel. Future Champs starts earlier, inside Northwest Washington gyms where discipline and mentorship begin.</description>
+      <category>Start Here</category>
+    </item>
+    <item>
+      <title>How Future Champs Protects Young Fighters on Camera</title>
+      <link>https://futurechampsgym.org/blog/post.html?slug=how-future-champs-protects-young-fighters-on-camera</link>
+      <guid>https://futurechampsgym.org/blog/post.html?slug=how-future-champs-protects-young-fighters-on-camera</guid>
+      <description>Documenting young and beginning athletes carries real responsibility. Here is the consent, privacy, and review standard that governs every frame we publish.</description>
+      <category>In Their Corner</category>
+    </item>
+    <item>
+      <title>What a Social Purpose Boxing Media Company Owes Seattle</title>
+      <link>https://futurechampsgym.org/blog/post.html?slug=what-a-social-purpose-boxing-media-company-owes-seattle</link>
+      <guid>https://futurechampsgym.org/blog/post.html?slug=what-a-social-purpose-boxing-media-company-owes-seattle</guid>
+      <description>Aligning editorial independence with Washington State RCW 23B.25 accountability standards: why community visibility, gym autonomy, and honest reporting come first.</description>
+      <category>The Work</category>
+    </item>
+  </channel>
+</rss>

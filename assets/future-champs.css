@@ -18,10 +18,12 @@
   --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-display: "Barlow Condensed", "Archivo Narrow", "Arial Narrow", Arial, sans-serif;
   --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-  --radius: 2px;
+  --radius: 999px;
+  --radius-card: 20px;
+  --radius-frame: 24px;
   --wrap: min(1280px, calc(100% - clamp(32px, 6vw, 96px)));
-  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
-  --nav-h: 72px;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --nav-h: 74px;
 }
 
 *, *::before, *::after {
@@ -1204,5 +1206,118 @@ body.drawer-open {
   html.js-motion [data-reveal] {
     opacity: 1 !important;
     transform: none !important;
+  }
+}
+
+/* Top-1% Sculptural Craft — Zero Hard Edges & Tactile Micro-Interactions */
+.btn,
+.filter-btn,
+.nav-toggle,
+.mobile-drawer-close,
+.cinema-controls button,
+.status-tag {
+  border-radius: var(--radius);
+}
+
+.btn {
+  padding: 0 24px;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0) scale(0.985);
+}
+
+.status-tag {
+  padding: 5px 13px;
+}
+
+.doc-frame,
+.feature-lead,
+.pillar-grid {
+  border-radius: var(--radius-frame);
+  overflow: hidden;
+}
+
+.doc-frame::before {
+  top: 22px;
+  left: 22px;
+  border-top-left-radius: 10px;
+}
+
+.doc-frame::after {
+  bottom: 22px;
+  right: 22px;
+  border-bottom-right-radius: 10px;
+}
+
+.founder-portrait.has-photo {
+  border-radius: var(--radius-frame);
+  overflow: hidden;
+}
+
+.gym-aside,
+.coverage-item {
+  border-radius: var(--radius-card);
+  transition: border-color 240ms var(--ease-editorial), transform 240ms var(--ease-editorial), background-color 240ms var(--ease-editorial);
+}
+
+.gym-aside:hover,
+.coverage-item:hover {
+  border-color: var(--line-strong);
+  transform: translateY(-2px);
+}
+
+.story-card {
+  border-top: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--bg);
+  padding: 26px;
+  transition: border-color 240ms var(--ease-editorial), transform 240ms var(--ease-editorial);
+}
+
+.story-card:hover {
+  border-color: var(--line-strong);
+  transform: translateY(-2px);
+}
+
+.editorial-panel {
+  border-top: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--bg);
+  padding: clamp(24px, 3.2vw, 34px);
+  transition: border-color 240ms var(--ease-editorial), transform 240ms var(--ease-editorial);
+}
+
+.editorial-panel:hover {
+  border-color: var(--line-strong);
+  transform: translateY(-2px);
+}
+
+.mobile-drawer-panel {
+  border-top-left-radius: var(--radius-frame);
+  border-bottom-left-radius: var(--radius-frame);
+}
+
+/* Refined scroll-reveal pacing: gentle settle with [0.22, 1, 0.36, 1] */
+html.js-motion [data-reveal] {
+  opacity: 0.9;
+  transform: translateY(18px);
+  transition: opacity 520ms var(--ease-editorial), transform 620ms var(--ease-editorial);
+}
+
+html.js-motion [data-reveal].is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 420px) {
+  .btn {
+    padding: 12px 20px;
   }
 }
