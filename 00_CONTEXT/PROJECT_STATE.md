@@ -1,10 +1,10 @@
 # Future Champs Project State
 
-**As of:** 2026-09-18  
-**Mode:** Brownfield reframing  
+**As of:** 2026-12-01  
+**Mode:** Brownfield elevation (Dark Documentary Ink editorial consolidation)  
 **Classification:** SELL + USE  
-**Release state:** READY FOR PREVIEW  
-**Production publication:** not verified  
+**Release state:** PREVIEW VERIFIED  
+**Production publication:** not verified (awaiting independent review & live Netlify deploy verification)  
 **Primary domain:** FutureChampsGym.org
 
 ## Current objective

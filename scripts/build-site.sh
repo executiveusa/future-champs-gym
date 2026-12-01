@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Future Champs full editorial publication bundle.
+# Publishes ONLY verified public routes and static assets; excludes backend, context, wiki, and content-studio.
+rm -rf dist
+mkdir -p dist/assets
+
+cp index.html dist/index.html
+cp robots.txt dist/robots.txt
+cp sitemap.xml dist/sitemap.xml
+cp assets/future-champs.css dist/assets/future-champs.css
+cp assets/future-champs-motion.js dist/assets/future-champs-motion.js
+cp assets/future-champs-round8.svg dist/assets/future-champs-round8.svg
+
+for dir in blog watch fighters gyms-and-corners coaches founder our-story about get-involved; do
+  cp -R "$dir" "dist/$dir"
+done
+
+# Safety assertions: private/governance directories must never ship to public CDN
+for forbidden in backend 00_CONTEXT content-studio wiki docs research strategy; do
+  test ! -e "dist/$forbidden"
+done
+
+echo "Future Champs public bundle ready:"
+find dist -type f | sort
