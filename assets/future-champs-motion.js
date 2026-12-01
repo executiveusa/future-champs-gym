@@ -9,6 +9,26 @@
     el.textContent = String(new Date().getFullYear());
   });
 
+  // Progressive drop-in hydration for Glenn Singleton Jr.'s portrait photo
+  const founderFrames = [...document.querySelectorAll('[data-founder-portrait]')];
+  if (founderFrames.length) {
+    fetch('/founder/founder-data.json')
+      .then(r => (r.ok ? r.json() : null))
+      .then(data => {
+        if (!data || !data.portrait_url) return;
+        founderFrames.forEach(frame => {
+          const img = document.createElement('img');
+          img.src = data.portrait_url;
+          img.alt = data.portrait_alt || 'Portrait of Glenn Singleton Jr.';
+          img.className = 'founder-portrait-img';
+          img.loading = 'lazy';
+          frame.classList.add('has-photo');
+          frame.replaceChildren(img);
+        });
+      })
+      .catch(() => {});
+  }
+
   // Accessible mobile navigation drawer
   const toggleBtn = document.querySelector('[data-nav-toggle]');
   const drawer = document.querySelector('[data-mobile-drawer]');

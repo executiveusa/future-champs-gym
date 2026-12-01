@@ -1,0 +1,43 @@
+{
+  "record_id": "FC-TC-ANCHOR-001",
+  "public_status": "HOLD",
+  "source_drive_id": "1FHJhrclLmViRw0FJNSXhBQWicEMig6LC",
+  "source_filename": "7e9334fa233135d3bcc115f01d3e93a5.mp4",
+  "alternate_drive_id": "1JTeLW34YG4N5Et73lkS9wdRB75nTojcD",
+  "duration_seconds": 106,
+  "resolution": "864x1920",
+  "subject_name": null,
+  "guardian_status": "pending_verification",
+  "clean_master_decision": "pending",
+  "transcript_status": "awaiting_drive_reconnect",
+  "cuts": [
+    {
+      "id": "anchor-cut",
+      "label": "Anchor Cut (45-90s)",
+      "start": null,
+      "end": null,
+      "goal": "Complete beginning-fighter story in subject's own words"
+    },
+    {
+      "id": "short-01-hook",
+      "label": "Short 01 - Hook (15-30s)",
+      "start": null,
+      "end": null,
+      "goal": "Strongest self-contained opening statement"
+    },
+    {
+      "id": "short-02-lesson",
+      "label": "Short 02 - Lesson (15-30s)",
+      "start": null,
+      "end": null,
+      "goal": "Training, discipline, or learning insight"
+    },
+    {
+      "id": "short-03-corner",
+      "label": "Short 03 - Corner (15-30s)",
+      "start": null,
+      "end": null,
+      "goal": "Coach, mentor, family, or gym support"
+    }
+  ]
+}

@@ -12,6 +12,9 @@ cp sitemap.xml dist/sitemap.xml
 cp assets/future-champs.css dist/assets/future-champs.css
 cp assets/future-champs-motion.js dist/assets/future-champs-motion.js
 cp assets/future-champs-round8.svg dist/assets/future-champs-round8.svg
+if [ -d assets/founder ]; then
+  cp -R assets/founder dist/assets/founder
+fi
 
 for dir in blog watch fighters gyms-and-corners coaches founder our-story about get-involved; do
   cp -R "$dir" "dist/$dir"
