@@ -1,0 +1,39 @@
+[
+  {
+    "slug": "summers-boxing-club",
+    "name": "Summers Boxing Club",
+    "city": "Arlington, Washington",
+    "address": "14215 101st Ave NE, Arlington, WA 98223",
+    "phone": "425-760-0742",
+    "lead_coach": "Bret Summers",
+    "website": "https://summersboxingclub.com/",
+    "profile_url": "/gyms-and-corners/summers-boxing-club/",
+    "summary": "Coach Bret Summers trains amateur and professional boxers in Arlington and runs a non-contact boxing fitness program for people living with Parkinson's disease.",
+    "interview_status": "not_yet_published"
+  },
+  {
+    "slug": "barrons-boxing",
+    "name": "Barron's Boxing",
+    "city": "Burlington, Washington",
+    "address": "468 Fashion Way, Burlington, WA 98233",
+    "phone": "360-996-1317",
+    "lead_coach": "Sylvester \"Doc\" Barron",
+    "co_owner": "Michelle Damrill",
+    "website": "https://www.barronsboxingllc.com/",
+    "profile_url": "/gyms-and-corners/barrons-boxing/",
+    "summary": "Founded by U.S. Marine Corps veteran and former professional heavyweight Sylvester \"Doc\" Barron with co-owner Michelle Damrill. Offers junior and adult instruction, open-gym sessions, and private coaching.",
+    "interview_status": "not_yet_published"
+  },
+  {
+    "slug": "nomad-boxing-club",
+    "name": "Nomad Boxing Club",
+    "city": "Seattle, Washington",
+    "address": "Seattle, WA",
+    "phone": null,
+    "lead_coach": "Manuel \"Manny\" Dunham",
+    "website": "https://nomadboxingclub.com/",
+    "profile_url": "/gyms-and-corners/nomad-boxing-club/",
+    "summary": "Founded in 2019 by Manuel \"Manny\" Dunham, offering mentorship-driven youth, women's, and adult boxing coaching alongside Coaches Gato and Isaiah.",
+    "interview_status": "rough_cut_in_private_review"
+  }
+]

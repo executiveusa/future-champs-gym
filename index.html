@@ -298,14 +298,22 @@
       <section class="participate-band" data-reveal aria-labelledby="participate-heading">
         <div class="wrap participate-grid">
           <div>
-            <h2 id="participate-heading">Know somebody whose story belongs in The Corner?</h2>
+            <h2 id="participate-heading">Join The Corner dispatch.</h2>
+            <p class="lead" style="margin-top:16px;">Get notified when new Seattle fighter conversations, Washington gym profiles, and editorial dispatches publish. Adult subscribers (18+) only. Zero spam.</p>
           </div>
           <div>
-            <p class="lead">We are building relationships with Seattle and Pacific Northwest gyms, coaches, families, and community partners.</p>
-            <div class="actions">
-              <a class="btn btn-primary" href="/get-involved/">How to participate</a>
-              <a class="btn" href="/watch/">Visit the video desk</a>
-            </div>
+            <form class="mvp-form" name="corner-dispatch" method="POST" action="/get-involved/thank-you/" data-netlify="true" netlify-honeypot="bot-field">
+              <input type="hidden" name="form-name" value="corner-dispatch">
+              <p class="sr-only-hp"><label>Leave blank: <input name="bot-field"></label></p>
+              <div class="inline-optin">
+                <div class="field">
+                  <label for="dispatch-email">Email address</label>
+                  <input id="dispatch-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Join mailing list</button>
+              </div>
+              <p class="fine">Want to nominate a Seattle gym, coach, or sponsor an episode? <a class="text-link" href="/get-involved/">Open the participation desk</a></p>
+            </form>
           </div>
         </div>
       </section>

@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#0e0f12">
-  <title>Get Involved | Future Champs</title>
-  <meta name="description" content="Learn how Future Champs handles story suggestions, gym collaborations, community partnerships, and youth-media permissions in Seattle and Washington State.">
+  <title>Get Involved &amp; Partner | Future Champs</title>
+  <meta name="description" content="Suggest a Seattle or Washington State boxing story, request an independent gym profile, or inquire about community and episode sponsorship with Future Champs.">
   <link rel="canonical" href="https://futurechampsgym.org/get-involved/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -61,34 +61,106 @@
   <main id="main">
     <section class="page-hero">
       <div class="wrap">
-        <span class="eyebrow">Participate</span>
-        <h1>Know a story worth telling<span class="accent-dot">?</span></h1>
-        <p class="lead">Future Champs documents beginning fighters, coaches, and independent boxing gyms across Seattle and Washington State using a consent-first review process.</p>
+        <span class="eyebrow">Participate &amp; Partner</span>
+        <h1>Work with Future Champs<span class="accent-dot">.</span></h1>
+        <p class="lead">Nominate an independent Washington gym or coach, inquire about episode sponsorship with MACS Digital Media, or connect as a Seattle community partner.</p>
       </div>
     </section>
 
-    <section class="section" data-reveal>
-      <div class="wrap pillar-grid">
-        <div class="pillar-cell">
-          <h3>Story Suggestions</h3>
-          <p>We are preparing a verified, human-reviewed submission channel for coaches, gym owners, and adult community members. It is not open yet. Please do not send personal information about a minor or unverified footage through public channels.</p>
+    <section class="section" data-reveal aria-labelledby="tracks-heading">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="tracks-heading">Three Ways to Collaborate</h2>
+          <p class="lead">Clear boundaries, zero middleman fees for gyms, and human review on every inquiry.</p>
         </div>
-        <div class="pillar-cell">
-          <h3>Gyms &amp; Coaches</h3>
-          <p>Independent Washington gyms always retain full ownership of their programs, schedules, and student relationships. Future Champs exists to document your room accurately and link readers directly to you.</p>
-        </div>
-        <div class="pillar-cell">
-          <h3>Community &amp; Sponsor Partners</h3>
-          <p>Produced with MACS Digital Media, Future Champs is preparing transparent local story-sponsorship packages that support documentary production without inventing reach or charitable tax claims.</p>
-        </div>
-        <div class="pillar-cell">
-          <h3>Rights &amp; Youth Safety</h3>
-          <p>No youth portrait, name, or video publishes without documented likeness permission and guardian approval where applicable. A verified contact address will be published here once the intake workflow is active.</p>
+        <div class="pillar-grid">
+          <div class="pillar-cell">
+            <h3>Independent Gym Profile</h3>
+            <p>For Washington boxing gym owners and coaches. We publish verified directory facts and link visitors directly to your website and phone number at no cost.</p>
+          </div>
+          <div class="pillar-cell">
+            <h3>The Corner Guest Nomination</h3>
+            <p>Suggest a coach, mentor, gym owner, or adult fighter (18+) whose story belongs in The Corner. Every recording goes through consent and editorial review.</p>
+          </div>
+          <div class="pillar-cell">
+            <h3>Episode &amp; Story Sponsorship</h3>
+            <p>Produced with MACS Digital Media. Local businesses and community backers can underwrite documentary production with transparent, verified attribution.</p>
+          </div>
+          <div class="pillar-cell">
+            <h3>Civic &amp; Community Pathways</h3>
+            <p>For Seattle and Puget Sound youth-workforce, civic, and nonprofit organizations aligned with our social-purpose mission.</p>
+          </div>
         </div>
       </div>
-      <div class="wrap actions">
-        <a class="btn btn-light" href="/gyms-and-corners/">Explore Washington gyms</a>
-        <a class="btn" href="/about/">Read governance &amp; social purpose</a>
+    </section>
+
+    <section class="section section-elevated" data-reveal aria-labelledby="intake-heading">
+      <div class="wrap founder-spread">
+        <div>
+          <h2 id="intake-heading" class="serif" style="font-size:clamp(2.2rem,4vw,3.4rem);line-height:1.02;margin:0 0 18px;">Send a reviewed inquiry.</h2>
+          <p class="body-copy">Submissions route to our editorial review queue for Glenn Singleton Jr. and MACS Digital Media. Please keep messages factual and concise.</p>
+          <div class="gym-aside" style="margin-top:24px;">
+            <span class="meta">Youth Safety Boundary</span>
+            <h4>Adult inquiries (18+) only</h4>
+            <p class="fine">Do not submit personal, medical, school, or identifying details about a minor through this public form. Youth features are coordinated offline directly with coaches and legal guardians.</p>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <form class="mvp-form" name="story-inquiry" method="POST" action="/get-involved/thank-you/" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="story-inquiry">
+            <p class="sr-only-hp"><label>Leave blank: <input name="bot-field"></label></p>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="inq-name">Full name</label>
+                <input id="inq-name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="inq-email">Email address</label>
+                <input id="inq-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="inq-role">How are you connecting?</label>
+                <select id="inq-role" name="role" required>
+                  <option value="">Select one</option>
+                  <option value="gym-owner-coach">Gym Owner / Coach</option>
+                  <option value="sponsor-partner">Sponsor / Business Partner</option>
+                  <option value="community-org">Community / Civic Organization</option>
+                  <option value="adult-fighter">Adult Fighter (18+)</option>
+                  <option value="guardian-inquiry">Parent / Guardian General Question</option>
+                  <option value="media">Media / Press</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="inq-city">Washington area</label>
+                <input id="inq-city" name="city" type="text" placeholder="Seattle, Arlington, Burlington, Tacoma...">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="inq-org">Gym or organization (optional)</label>
+              <input id="inq-org" name="organization" type="text" autocomplete="organization">
+            </div>
+
+            <div class="field">
+              <label for="inq-message">Your message or story suggestion</label>
+              <textarea id="inq-message" name="message" required placeholder="Share the gym, coach, partnership idea, or question. Do not include private details about minors."></textarea>
+            </div>
+
+            <div class="check-field">
+              <input id="inq-adult" name="adult_and_youth_safe" type="checkbox" value="confirmed" required>
+              <label for="inq-adult">I confirm I am 18 or older and am not submitting private, medical, school, or identifying information about a minor.</label>
+            </div>
+
+            <div>
+              <button type="submit" class="btn btn-primary">Submit inquiry</button>
+            </div>
+          </form>
+        </div>
       </div>
     </section>
   </main>
@@ -97,7 +169,7 @@
     <div class="wrap">
       <div class="footer-bottom" style="padding-top:0;">
         <span>Future Champs &copy; <span data-year>2026</span> | Seattle, Washington</span>
-        <a class="text-link" href="/blog/">The Corner</a>
+        <a class="text-link" href="/about/">Social purpose &amp; governance</a>
       </div>
     </div>
   </footer>
