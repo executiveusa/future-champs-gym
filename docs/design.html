@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Future Champs - Live Design System (BuilderOS Mirror)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/future-champs.css">
+  <style>
+    .swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+    .swatch{border:1px solid var(--line-strong);border-radius:var(--radius-card);overflow:hidden;background:var(--bg-elevated)}
+    .swatch-chip{height:84px}
+    .swatch-meta{padding:14px;font-size:.85rem}
+    .swatch-meta code{display:block;color:var(--muted);margin-top:4px}
+  </style>
+</head>
+<body>
+  <main class="wrap" style="padding:56px 0 96px;">
+    <span class="eyebrow">BuilderOS Style Guide Mirror</span>
+    <h1 class="serif" style="font-size:clamp(2.8rem,6vw,4.8rem);line-height:.98;margin:0 0 16px;">Future Champs Design System<span class="accent-dot">.</span></h1>
+    <p class="lead">Human-readable live mirror of <code>docs/design.md</code> and <code>assets/future-champs.css</code>. Dark Documentary Ink + Zero-Hard-Edge sculptural craft.</p>
+
+    <section class="section">
+      <h2 class="serif" style="font-size:2.4rem;margin:0 0 24px;">Color Tokens</h2>
+      <div class="swatches">
+        <div class="swatch"><div class="swatch-chip" style="background:#0e0f12"></div><div class="swatch-meta"><strong>Obsidian Ground</strong><code>--bg: #0e0f12</code></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#15181f"></div><div class="swatch-meta"><strong>Elevated Ink</strong><code>--bg-elevated: #15181f</code></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#f2efe9"></div><div class="swatch-meta"><strong>Warm Bone</strong><code>--ink: #f2efe9</code></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#b81d2a"></div><div class="swatch-meta"><strong>Future Red</strong><code>--red: #b81d2a</code></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#e04f5b"></div><div class="swatch-meta"><strong>Accessible Red</strong><code>--red-bright: #e04f5b</code></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#9ea7b3"></div><div class="swatch-meta"><strong>Steel Metadata</strong><code>--muted: #9ea7b3</code></div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="serif" style="font-size:2.4rem;margin:0 0 24px;">Typography</h2>
+      <p class="serif" style="font-size:clamp(2.2rem,4vw,3.6rem);line-height:1;margin:0 0 16px;">Cormorant Garamond Display Headline.</p>
+      <p class="display" style="font-size:2rem;margin:0 0 16px;">BARLOW CONDENSED ATHLETIC UTILITY / SEATTLE, WA</p>
+      <p class="body-copy">IBM Plex Sans body copy at 16px+ with 1.6 line-height and 64ch max measure for effortless long-form reading on phones and desktops.</p>
+    </section>
+
+    <section class="section">
+      <h2 class="serif" style="font-size:2.4rem;margin:0 0 24px;">Sculptural Controls &amp; Surfaces</h2>
+      <div class="actions" style="margin-top:0;margin-bottom:28px;">
+        <button type="button" class="btn btn-primary">Primary Capsule</button>
+        <button type="button" class="btn btn-light">Light Capsule</button>
+        <button type="button" class="btn">Secondary Capsule</button>
+        <span class="status-tag">Status Pill</span>
+      </div>
+      <div class="split-pair">
+        <div class="doc-frame"><div class="doc-frame-top"><span class="meta">24px Frame</span><span class="status-tag">Showcase</span></div><div class="doc-frame-body"><h3>Documentary Frame</h3><p>Architectural corner brackets with zero hard exterior edges.</p></div></div>
+        <div class="form-card">
+          <div class="field"><label for="demo-email">16px Accessible Input</label><input id="demo-email" type="email" placeholder="you@example.com"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
