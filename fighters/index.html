@@ -89,6 +89,17 @@
         </div>
       </div>
     </section>
+    <section class="section section-elevated" data-reveal aria-labelledby="fighters-roster-heading">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="fighters-roster-heading">Verified Fighter Profiles</h2>
+          <p class="lead">Profiles appear here automatically as soon as identity, guardian permission, and editorial review are approved.</p>
+        </div>
+        <div id="fighters-grid" class="story-list" aria-live="polite">
+          <p class="fine">No public fighter profiles are released yet. We will publish real beginning fighters here once consent and editorial sign-off are complete.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -99,5 +110,28 @@
       </div>
     </div>
   </footer>
+
+  <script>
+  (() => {
+    const esc = v => String(v ?? '').replace(/[&<>'"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[c]));
+    fetch('/fighters/fighters.json')
+      .then(r => r.ok ? r.json() : [])
+      .then(rows => {
+        const grid = document.getElementById('fighters-grid');
+        if (!grid || !Array.isArray(rows)) return;
+        const pub = rows.filter(f => f && f.status === 'published' && f.name);
+        if (!pub.length) return;
+        grid.innerHTML = pub.map(f =>
+          '<article class="story-card">' +
+          '<div class="meta">' + esc(f.city || 'Washington') + (f.gym ? ' | ' + esc(f.gym) : '') + '</div>' +
+          '<h3>' + esc(f.name) + '</h3>' +
+          (f.bio ? '<p>' + esc(f.bio) + '</p>' : '') +
+          (f.video_url ? '<div class="story-foot"><a class="text-link" href="' + esc(f.video_url) + '" target="_blank" rel="noopener noreferrer">Watch story</a></div>' : '') +
+          '</article>'
+        ).join('');
+      })
+      .catch(() => {});
+  })();
+  </script>
 </body>
 </html>

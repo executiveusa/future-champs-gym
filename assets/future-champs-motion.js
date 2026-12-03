@@ -9,22 +9,40 @@
     el.textContent = String(new Date().getFullYear());
   });
 
-  // Progressive drop-in hydration for Glenn Singleton Jr.'s portrait photo
+  // Progressive drop-in hydration for Glenn Singleton Jr.'s portrait, quote, and bio
   const founderFrames = [...document.querySelectorAll('[data-founder-portrait]')];
-  if (founderFrames.length) {
+  const founderQuotes = [...document.querySelectorAll('[data-founder-quote]')];
+  const founderBios = [...document.querySelectorAll('[data-founder-bio]')];
+  if (founderFrames.length || founderQuotes.length || founderBios.length) {
     fetch('/founder/founder-data.json')
       .then(r => (r.ok ? r.json() : null))
       .then(data => {
-        if (!data || !data.portrait_url) return;
-        founderFrames.forEach(frame => {
-          const img = document.createElement('img');
-          img.src = data.portrait_url;
-          img.alt = data.portrait_alt || 'Portrait of Glenn Singleton Jr.';
-          img.className = 'founder-portrait-img';
-          img.loading = 'lazy';
-          frame.classList.add('has-photo');
-          frame.replaceChildren(img);
-        });
+        if (!data) return;
+        if (data.portrait_url) {
+          founderFrames.forEach(frame => {
+            const img = document.createElement('img');
+            img.src = data.portrait_url;
+            img.alt = data.portrait_alt || 'Portrait of Glenn Singleton Jr.';
+            img.className = 'founder-portrait-img';
+            img.loading = 'lazy';
+            frame.classList.add('has-photo');
+            frame.replaceChildren(img);
+          });
+        }
+        if (data.approved_by_founder && data.quote) {
+          founderQuotes.forEach(el => { el.textContent = data.quote; });
+        }
+        if (data.approved_by_founder && Array.isArray(data.bio_paragraphs) && data.bio_paragraphs.length) {
+          founderBios.forEach(box => {
+            box.replaceChildren(...data.bio_paragraphs.map((text, idx) => {
+              const p = document.createElement('p');
+              p.className = 'body-copy';
+              if (idx > 0) p.style.marginTop = '16px';
+              p.textContent = text;
+              return p;
+            }));
+          });
+        }
       })
       .catch(() => {});
   }

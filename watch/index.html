@@ -96,6 +96,24 @@
         </div>
       </div>
     </section>
+    <section class="section section-elevated" data-reveal aria-labelledby="watch-archive-heading">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="watch-archive-heading">Published Cuts &amp; Shorts</h2>
+          <p class="lead">Filter approved films by lane as they clear editorial and rights review.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter videos by lane">
+          <button type="button" class="filter-btn" data-vlane="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-vlane="start-here" aria-pressed="false">Start Here</button>
+          <button type="button" class="filter-btn" data-vlane="in-their-corner" aria-pressed="false">In Their Corner</button>
+          <button type="button" class="filter-btn" data-vlane="the-work" aria-pressed="false">The Work</button>
+          <button type="button" class="filter-btn" data-vlane="ringside" aria-pressed="false">Ringside</button>
+        </div>
+        <div id="watch-grid" class="story-list" aria-live="polite">
+          <p class="fine">No public films are released yet. Once Anchor 001 clears review and is marked published in <code>watch/videos.json</code>, it will appear here automatically.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -106,5 +124,39 @@
       </div>
     </div>
   </footer>
+
+  <script>
+  (() => {
+    const esc = v => String(v ?? '').replace(/[&<>'"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[c]));
+    let items = [];
+    let lane = 'all';
+    const render = () => {
+      const grid = document.getElementById('watch-grid');
+      if (!grid) return;
+      const pub = items.filter(x => x && x.status === 'published' && x.video_url);
+      const list = lane === 'all' ? pub : pub.filter(x => x.lane === lane);
+      if (!list.length) {
+        grid.innerHTML = '<p class="fine">No public films are released in this lane yet. Approved cuts will appear here automatically after rights and editorial sign-off.</p>';
+        return;
+      }
+      grid.innerHTML = list.map(v =>
+        '<article class="story-card">' +
+        '<div class="meta">' + esc(v.category || 'The Corner') + (v.duration ? ' | ' + esc(v.duration) : '') + '</div>' +
+        '<h3>' + esc(v.title) + '</h3>' +
+        '<p>' + esc(v.dek) + '</p>' +
+        '<div class="story-foot"><a class="btn btn-light" href="' + esc(v.video_url) + '" target="_blank" rel="noopener noreferrer">Watch film</a></div>' +
+        '</article>'
+      ).join('');
+    };
+    document.querySelectorAll('[data-vlane]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        lane = btn.dataset.vlane || 'all';
+        document.querySelectorAll('[data-vlane]').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+        render();
+      });
+    });
+    fetch('/watch/videos.json').then(r => r.ok ? r.json() : []).then(d => { items = Array.isArray(d) ? d : []; render(); }).catch(() => {});
+  })();
+  </script>
 </body>
 </html>
