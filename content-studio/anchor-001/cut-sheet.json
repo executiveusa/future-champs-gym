@@ -6,38 +6,44 @@
   "alternate_drive_id": "1JTeLW34YG4N5Et73lkS9wdRB75nTojcD",
   "duration_seconds": 106,
   "resolution": "864x1920",
-  "subject_name": null,
-  "guardian_status": "pending_verification",
-  "clean_master_decision": "pending",
-  "transcript_status": "awaiting_drive_reconnect",
+  "gyms_visible": [
+    "K2 Gym (K2GYM.COM)",
+    "Carrillo Boxing (Est. 24)"
+  ],
+  "subjects_summary": "10 youth/beginning fighters (ages 9, 10, 14, 16+ spoken on camera) + 1 Carrillo Boxing coach wrapping hands; filmed by Glenn Singleton Jr. (@darunna.singleton)",
+  "guardian_status": "required_for_minors_before_publication",
+  "music_rights_status": "commercial_track_present_needs_clean_camera_audio_or_license",
+  "clean_master_decision": "check_glenn_phone_or_alternate_drive_file_for_non_tiktok_export",
+  "privacy_notes": "Blur WA license plates CSX1964 and BTD1829 before publication",
+  "transcript_status": "draft_complete_verify_name_spellings",
   "cuts": [
     {
       "id": "anchor-cut",
-      "label": "Anchor Cut (45-90s)",
-      "start": null,
-      "end": null,
-      "goal": "Complete beginning-fighter story in subject's own words"
+      "label": "Anchor Cut - Fight Night Roll Call (00:00 - 01:42)",
+      "start": "00:00.0",
+      "end": "01:42.5",
+      "goal": "Trim TikTok end-card (01:43-01:46); keep full K2 Gym + Carrillo Boxing fighter roll call and coach closing shot once guardian & audio rights clear"
     },
     {
       "id": "short-01-hook",
-      "label": "Short 01 - Hook (15-30s)",
-      "start": null,
-      "end": null,
-      "goal": "Strongest self-contained opening statement"
+      "label": "Short 01 - K2 Gym Roll Call & First Fight Energy (00:15 - 00:42)",
+      "start": "00:15.0",
+      "end": "00:42.0",
+      "goal": "Noah, K2 van reveal, and first-fight excitement with Glenn's 'I seen you hit the bag already' moment"
     },
     {
       "id": "short-02-lesson",
-      "label": "Short 02 - Lesson (15-30s)",
-      "start": null,
-      "end": null,
-      "goal": "Training, discipline, or learning insight"
+      "label": "Short 02 - Carrillo Boxing Next Generation (00:54 - 01:31)",
+      "start": "00:54.0",
+      "end": "01:31.5",
+      "goal": "14, 10, 16, and 9-year-old Carrillo Boxing youth fighters stepping up to the camera (strictly guardian-gated)"
     },
     {
       "id": "short-03-corner",
-      "label": "Short 03 - Corner (15-30s)",
-      "start": null,
-      "end": null,
-      "goal": "Coach, mentor, family, or gym support"
+      "label": "Short 03 - The Coach Wrapping Hands (01:31 - 01:40)",
+      "start": "01:31.5",
+      "end": "01:40.0",
+      "goal": "Adult-only documentary moment: Carrillo Boxing coach calmly wrapping hand wraps at the tailgate before the bouts (fastest clearance path)"
     }
   ]
 }
