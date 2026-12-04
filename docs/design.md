@@ -2,26 +2,26 @@
 
 ```yaml
 design_system:
-  name: "Future Champs - Dark Documentary Ink"
-  version: "2.0.0"
-  mode: "dark"
+  name: "Future Champs - Bright Editorial Daylight"
+  version: "3.0.0"
+  mode: "light"
   governing_idea: "Every fighter starts somewhere. Future Champs documents the work before the spotlight."
-  visual_world: "Seattle boxing documentary / neighborhood broadcast"
+  visual_world: "Seattle boxing documentary / daylight broadsheet publication"
   emotional_target: "Earned possibility"
   motion_thesis: "bell -> cut -> breath -> impact -> stillness"
 
 tokens:
   color:
-    bg: "#0e0f12"
-    bg_elevated: "#15181f"
-    bg_panel: "#1a1e27"
-    ink: "#f2efe9"
-    ink_soft: "#d2cec6"
-    muted: "#9ea7b3"
+    bg: "#faf8f4"
+    bg_elevated: "#f1ece3"
+    bg_card: "#ffffff"
+    ink: "#111317"
+    ink_soft: "#3b4048"
+    muted: "#555c66"
     red: "#b81d2a"
-    red_bright: "#e04f5b"
-    line: "rgba(242, 239, 233, 0.14)"
-    line_strong: "rgba(242, 239, 233, 0.28)"
+    red_hover: "#991621"
+    line: "rgba(17, 19, 23, 0.12)"
+    line_strong: "rgba(17, 19, 23, 0.22)"
 
   typography:
     serif_display: "\"Cormorant Garamond\", Georgia, \"Times New Roman\", serif"
