@@ -1,11 +1,11 @@
 # Future Champs Project State
 
-**As of:** 2026-12-01  
-**Mode:** Brownfield elevation (Dark Documentary Ink editorial consolidation)  
+**As of:** 2026-12-04  
+**Mode:** Bright Editorial Daylight v3.0 (Production Live)  
 **Classification:** SELL + USE  
-**Release state:** PREVIEW VERIFIED  
-**Production publication:** not verified (awaiting independent review & live Netlify deploy verification)  
-**Primary domain:** FutureChampsGym.org
+**Release state:** PRODUCTION VERIFIED  
+**Production publication:** verified live on `https://futurechamps.netlify.app/` (27/27 routes & assets HTTP 200; 3/3 private paths HTTP 404; commit `1fe2785`)  
+**Primary domain:** FutureChampsGym.org (custom DNS cutover pending)
 
 ## Current objective
 
