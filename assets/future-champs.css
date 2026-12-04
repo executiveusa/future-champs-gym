@@ -1450,3 +1450,54 @@ body.drawer-open {
     transform: none !important;
   }
 }
+
+/* Editorial Documentary Photo Plates (Zero Overlaid Pills, 24px Sculptural Frame) */
+.photo-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.photo-plate {
+  border-radius: var(--radius-frame);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow-soft);
+}
+
+.photo-plate img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  transition: transform 600ms var(--ease-editorial);
+}
+
+.photo-plate:hover img {
+  transform: scale(1.02);
+}
+
+.photo-plate-4x3 img {
+  aspect-ratio: 4 / 3;
+}
+
+.photo-plate-16x9 img {
+  aspect-ratio: 16 / 9;
+}
+
+.photo-caption {
+  font-size: 0.86rem;
+  color: var(--muted);
+  padding-inline: 4px;
+}
+
+.corner-media-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  margin-bottom: 16px;
+}

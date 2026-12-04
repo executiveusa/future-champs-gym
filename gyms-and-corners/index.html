@@ -70,8 +70,14 @@
     <section class="section" data-reveal aria-labelledby="gyms-list-heading">
       <div class="wrap">
         <h2 id="gyms-list-heading" class="meta" style="margin:0 0 18px;">Independent Directory</h2>
+        <div class="filter-bar" role="group" aria-label="Filter Washington gyms by city">
+          <button type="button" class="filter-btn" data-city-filter="all" aria-pressed="true">All Washington</button>
+          <button type="button" class="filter-btn" data-city-filter="seattle" aria-pressed="false">Seattle</button>
+          <button type="button" class="filter-btn" data-city-filter="arlington" aria-pressed="false">Arlington</button>
+          <button type="button" class="filter-btn" data-city-filter="burlington" aria-pressed="false">Burlington</button>
+        </div>
         <div class="gym-index">
-          <article class="gym-row" aria-labelledby="summers-title">
+          <article class="gym-row" data-city="arlington" aria-labelledby="summers-title">
             <div>
               <span class="meta">Arlington, Washington</span>
               <h3 id="summers-title">Summers Boxing Club</h3>
@@ -94,7 +100,7 @@
             </aside>
           </article>
 
-          <article class="gym-row" aria-labelledby="barrons-title">
+          <article class="gym-row" data-city="burlington" aria-labelledby="barrons-title">
             <div>
               <span class="meta">Burlington, Washington</span>
               <h3 id="barrons-title">Barron's Boxing</h3>
@@ -117,7 +123,7 @@
             </aside>
           </article>
 
-          <article class="gym-row" aria-labelledby="nomad-title">
+          <article class="gym-row" data-city="seattle" aria-labelledby="nomad-title">
             <div>
               <span class="meta">Seattle, Washington</span>
               <h3 id="nomad-title">Nomad Boxing Club</h3>
@@ -167,5 +173,18 @@
       </div>
     </div>
   </footer>
+  <script>
+  (() => {
+    const btns = [...document.querySelectorAll('[data-city-filter]')];
+    const rows = [...document.querySelectorAll('.gym-row[data-city]')];
+    btns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const city = btn.dataset.cityFilter || 'all';
+        btns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+        rows.forEach(r => { r.hidden = city !== 'all' && r.dataset.city !== city; });
+      });
+    });
+  })();
+  </script>
 </body>
 </html>
