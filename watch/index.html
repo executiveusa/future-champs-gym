@@ -107,8 +107,44 @@
           <button type="button" class="filter-btn" data-vlane="the-work" aria-pressed="false">The Work</button>
           <button type="button" class="filter-btn" data-vlane="ringside" aria-pressed="false">Ringside</button>
         </div>
-        <div id="watch-grid" class="story-list" aria-live="polite">
-          <p class="fine">No public films are released yet. Once Anchor 001 clears review and is marked published in <code>watch/videos.json</code>, it will appear here automatically.</p>
+        <div id="watch-grid" class="watch-shelf" aria-live="polite">
+          <article class="watch-anchor-card">
+            <div class="drop-slot drop-slot--dark drop-slot--16x9" role="img" aria-label="Anchor 001 video drop-in slot, 16:9">
+              <div class="drop-slot-head">
+                <span class="drop-slot-badge drop-slot-badge--red">Anchor Video · In Review</span>
+                <span class="drop-slot-ratio">16:9 · 1:46</span>
+              </div>
+              <div class="drop-slot-body">
+                <span class="drop-slot-title">Anchor 001: Beginning Fighter Story</span>
+                <span class="drop-slot-meta">Drop in video_url + poster_url via watch/videos.json</span>
+              </div>
+            </div>
+            <h3>Anchor 001 (Clearing Rights)</h3>
+            <p class="body-copy">Publishes here automatically once consent, captions, and Glenn's editorial sign-off are complete.</p>
+          </article>
+          <div class="shorts-strip">
+            <article class="short-card">
+              <div class="drop-slot drop-slot--dark drop-slot--9x16" role="img" aria-label="Short 01 video drop-in slot, 9:16">
+                <div class="drop-slot-head"><span class="drop-slot-badge drop-slot-badge--red">Short 01</span><span class="drop-slot-ratio">9:16</span></div>
+                <div class="drop-slot-body"><span class="drop-slot-title">Why They Walked In</span><span class="drop-slot-meta">watch/videos.json</span></div>
+              </div>
+              <h4>Start Here Cut</h4>
+            </article>
+            <article class="short-card">
+              <div class="drop-slot drop-slot--dark drop-slot--9x16" role="img" aria-label="Short 02 video drop-in slot, 9:16">
+                <div class="drop-slot-head"><span class="drop-slot-badge">Short 02</span><span class="drop-slot-ratio">9:16</span></div>
+                <div class="drop-slot-body"><span class="drop-slot-title">Coach Wrapping Hands</span><span class="drop-slot-meta">watch/videos.json</span></div>
+              </div>
+              <h4>In Their Corner</h4>
+            </article>
+            <article class="short-card">
+              <div class="drop-slot drop-slot--dark drop-slot--9x16" role="img" aria-label="Short 03 video drop-in slot, 9:16">
+                <div class="drop-slot-head"><span class="drop-slot-badge">Short 03</span><span class="drop-slot-ratio">9:16</span></div>
+                <div class="drop-slot-body"><span class="drop-slot-title">Gym Floor Training</span><span class="drop-slot-meta">watch/videos.json</span></div>
+              </div>
+              <h4>The Work Cut</h4>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -134,6 +170,7 @@
       const pub = items.filter(x => x && x.status === 'published' && x.video_url);
       const list = lane === 'all' ? pub : pub.filter(x => x.lane === lane);
       if (!list.length) {
+        if (lane === 'all') return;
         grid.innerHTML = '<p class="fine">No public films are released in this lane yet. Approved cuts will appear here automatically after rights and editorial sign-off.</p>';
         return;
       }

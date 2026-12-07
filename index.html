@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#0a0a0a">
   <title>Future Champs | Seattle Boxing Documentary &amp; Editorial Publication</title>
   <meta name="description" content="Every fighter starts somewhere. Seattle boxing stories documenting beginning fighters, coaches, and independent Washington gyms.">
   <link rel="canonical" href="https://futurechampsgym.org/">
@@ -11,11 +11,9 @@
   <meta property="og:title" content="Future Champs | Seattle Boxing Documentary">
   <meta property="og:description" content="Every fighter starts somewhere. Seattle boxing stories, coaches, and independent Washington gyms.">
   <meta property="og:url" content="https://futurechampsgym.org/">
-  <meta property="og:image" content="https://futurechampsgym.org/assets/hero-ring-corner.jpg">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Future Champs | Seattle Boxing Documentary">
   <meta name="twitter:description" content="Every fighter starts somewhere. Seattle boxing stories, coaches, and independent Washington gyms.">
-  <meta name="twitter:image" content="https://futurechampsgym.org/assets/hero-ring-corner.jpg">
   <link rel="preconnect" href="https://v3b.fal.media" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -98,26 +96,38 @@
     </div>
 
     <main id="main">
-      <!-- Beat 1: Full-Bleed Boxing Poster Hero -->
-      <section class="hero-poster">
-        <div class="hero-poster-copy">
-          <div class="hero-stamp">
-            <span class="hero-stamp-red">Seattle, WA</span>
-          </div>
-          <div>
-            <h1>Every fighter starts somewhere<span class="accent-dot">.</span></h1>
-            <p class="lead" style="margin-top:18px;">Seattle boxing stories. Beginning fighters, coaches, and independent Washington gyms.</p>
-            <div class="actions">
-              <a class="btn btn-primary" href="/gyms-and-corners/">Explore gyms</a>
-              <a class="btn" href="/blog/">The Corner</a>
+      <!-- Section 1: Full-Page Hero (100svh - 68px) with Labeled Hero Drop-In Slot -->
+      <section class="hero-full" aria-labelledby="hero-heading">
+        <div class="hero-full-top">
+          <div class="wrap hero-full-top-inner">
+            <div class="hero-stamp">
+              <span class="hero-stamp-red">Seattle · Pacific Northwest</span>
             </div>
           </div>
         </div>
 
-        <div class="hero-poster-media">
-          <img src="/assets/hero-ring-corner.jpg" alt="Empty boxing ring corner in overcast Pacific Northwest morning light with red corner pad and white ropes" width="1200" height="896" fetchpriority="high">
-          <div class="hero-media-bar">
-            <span>The quiet room before the bell</span>
+        <div class="hero-slot-center">
+          <div class="wrap">
+            <div class="hero-slot-box" role="note" aria-label="Drop-in hero photo or video placeholder">
+              <span class="slot-kicker">Hero Photo or Video · 16:9 Full-Bleed</span>
+              <span class="slot-label">Seattle Gym Floor, Coach Wrapping Hands, or Beginning Fighter</span>
+              <span class="slot-file">Drop in approved documentary still or silent MP4 background loop</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-full-bottom">
+          <div class="wrap hero-full-grid">
+            <div>
+              <h1 id="hero-heading">Every fighter starts somewhere<span class="accent-dot">.</span></h1>
+            </div>
+            <div class="hero-full-aside">
+              <p class="lead">Seattle boxing stories. Beginning fighters, coaches, and independent Washington gyms.</p>
+              <div class="actions" style="margin-top:0;">
+                <a class="btn btn-primary" href="/blog/">Read The Corner</a>
+                <a class="btn" href="/gyms-and-corners/">Explore gyms</a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -142,14 +152,212 @@
         </div>
       </div>
 
-      <!-- Beat 2: Washington Gyms Fight-Card Ledger -->
-      <section class="section" data-reveal aria-labelledby="gyms-heading">
+      <!-- Section 2: Top Rank News-Inspired Filterable Editorial Desk (The Corner) -->
+      <section class="section" id="corner-news" data-reveal aria-labelledby="corner-heading">
         <div class="wrap">
-          <div class="section-heading">
+          <div class="news-header">
+            <h2 id="corner-heading">The Corner</h2>
+            <div class="filter-bar" role="group" aria-label="Filter stories by lane">
+              <button type="button" class="filter-btn" data-home-lane="all" aria-pressed="true">All</button>
+              <button type="button" class="filter-btn" data-home-lane="start-here" aria-pressed="false">Start Here</button>
+              <button type="button" class="filter-btn" data-home-lane="in-their-corner" aria-pressed="false">In Their Corner</button>
+              <button type="button" class="filter-btn" data-home-lane="the-work" aria-pressed="false">The Work</button>
+              <button type="button" class="filter-btn" data-home-lane="ringside" aria-pressed="false">Ringside</button>
+            </div>
+          </div>
+
+          <!-- Featured Lead Story -->
+          <div id="home-lead-story" class="news-lead">
+            <div class="drop-slot drop-slot--16x9" role="img" aria-label="Lead story photo drop-in slot, 16:9">
+              <div class="drop-slot-head">
+                <span class="drop-slot-badge drop-slot-badge--red">Lead Story Photo</span>
+                <span class="drop-slot-ratio">16:9</span>
+              </div>
+              <div class="drop-slot-body">
+                <span class="drop-slot-title">Beginning Fighter or Gym Doorway Still</span>
+                <span class="drop-slot-meta">Drop in image_url via blog/posts.json</span>
+              </div>
+            </div>
+            <div class="news-lead-body">
+              <div class="news-kicker">
+                <span class="lane-tag">Start Here</span>
+                <span class="date-tag">Nov 30, 2026</span>
+              </div>
+              <h3><a href="/blog/post.html?slug=why-we-document-the-beginning">Why We Document the Beginning</a></h3>
+              <p class="body-copy">Most boxing media shows up after the highlight reel. Future Champs starts earlier, inside Northwest Washington gyms where discipline and mentorship begin.</p>
+              <div class="actions" style="margin-top:6px;">
+                <a class="btn btn-light" href="/blog/post.html?slug=why-we-document-the-beginning">Read story</a>
+                <a class="btn" href="/blog/">All stories</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Multi-Column News Grid (Hydrated from blog/posts.json + Supabase) -->
+          <div id="home-news-grid" class="news-grid" aria-live="polite">
+            <article class="news-card">
+              <div class="drop-slot drop-slot--16x9" role="img" aria-label="Story photo drop-in slot, 16:9">
+                <div class="drop-slot-head">
+                  <span class="drop-slot-badge">Story Photo</span>
+                  <span class="drop-slot-ratio">16:9</span>
+                </div>
+                <div class="drop-slot-body">
+                  <span class="drop-slot-title">Coach &amp; Parent Ringside Still</span>
+                  <span class="drop-slot-meta">Drop in image_url via blog/posts.json</span>
+                </div>
+              </div>
+              <div class="news-kicker">
+                <span class="lane-tag">In Their Corner</span>
+                <span class="date-tag">Nov 28, 2026</span>
+              </div>
+              <h3><a href="/blog/post.html?slug=how-future-champs-protects-young-fighters-on-camera">How Future Champs Protects Young Fighters on Camera</a></h3>
+              <p>Consent, privacy, and human review before any youth frame publishes.</p>
+              <div class="news-card-foot">
+                <span class="fine">4 min read</span>
+                <a class="text-link" href="/blog/post.html?slug=how-future-champs-protects-young-fighters-on-camera">Read</a>
+              </div>
+            </article>
+
+            <article class="news-card">
+              <div class="drop-slot drop-slot--16x9" role="img" aria-label="Story photo drop-in slot, 16:9">
+                <div class="drop-slot-head">
+                  <span class="drop-slot-badge">Story Photo</span>
+                  <span class="drop-slot-ratio">16:9</span>
+                </div>
+                <div class="drop-slot-body">
+                  <span class="drop-slot-title">Independent Washington Gym Floor</span>
+                  <span class="drop-slot-meta">Drop in image_url via blog/posts.json</span>
+                </div>
+              </div>
+              <div class="news-kicker">
+                <span class="lane-tag">The Work</span>
+                <span class="date-tag">Nov 25, 2026</span>
+              </div>
+              <h3><a href="/blog/post.html?slug=what-a-social-purpose-boxing-media-company-owes-seattle">What a Social Purpose Boxing Media Company Owes Seattle</a></h3>
+              <p>Community visibility, gym autonomy, and honest reporting under WA RCW 23B.25.</p>
+              <div class="news-card-foot">
+                <span class="fine">4 min read</span>
+                <a class="text-link" href="/blog/post.html?slug=what-a-social-purpose-boxing-media-company-owes-seattle">Read</a>
+              </div>
+            </article>
+
+            <article class="news-card">
+              <div class="drop-slot drop-slot--16x9" role="img" aria-label="Next dispatch photo drop-in slot, 16:9">
+                <div class="drop-slot-head">
+                  <span class="drop-slot-badge">Next Story Photo</span>
+                  <span class="drop-slot-ratio">16:9</span>
+                </div>
+                <div class="drop-slot-body">
+                  <span class="drop-slot-title">Next Approved Gym or Fighter Story</span>
+                  <span class="drop-slot-meta">Auto-fills when published to blog/posts.json</span>
+                </div>
+              </div>
+              <div class="news-kicker">
+                <span class="lane-tag">Ringside</span>
+                <span class="date-tag">Open slot</span>
+              </div>
+              <h3><a href="/get-involved/">Suggest a Washington Gym or Coach Story</a></h3>
+              <p>Know a beginning fighter or local coach worth documenting? Send a tip.</p>
+              <div class="news-card-foot">
+                <span class="fine">18+ intake</span>
+                <a class="text-link" href="/get-involved/">Submit tip</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Watch / Video Desk Drop-In Shelf -->
+      <section class="section section-elevated" id="watch-shelf" data-reveal aria-labelledby="watch-heading">
+        <div class="wrap">
+          <div class="news-header">
+            <h2 id="watch-heading">Watch</h2>
+            <a class="text-link" href="/watch/">Open video desk</a>
+          </div>
+
+          <div class="watch-shelf" id="home-watch-grid">
+            <article class="watch-anchor-card">
+              <div class="drop-slot drop-slot--dark drop-slot--16x9" role="img" aria-label="Anchor film video drop-in slot, 16:9">
+                <div class="drop-slot-head">
+                  <span class="drop-slot-badge drop-slot-badge--red">Anchor Video · In Review</span>
+                  <span class="drop-slot-ratio">16:9 · 1:46</span>
+                </div>
+                <div class="drop-slot-body">
+                  <span class="drop-slot-title">Anchor 001: Beginning Fighter Conversation</span>
+                  <span class="drop-slot-meta">Drop in video_url + poster_url via watch/videos.json after guardian sign-off</span>
+                </div>
+              </div>
+              <h3>Anchor 001 (Clearing Rights)</h3>
+              <p class="body-copy">First recorded beginning-fighter cut from the archive. Publishes automatically once consent, captions, and Glenn's review are complete.</p>
+            </article>
+
+            <div>
+              <span class="meta" style="display:block;margin-bottom:12px;">Vertical Shorts Drop-In Slots</span>
+              <div class="shorts-strip">
+                <article class="short-card">
+                  <div class="drop-slot drop-slot--dark drop-slot--9x16" role="img" aria-label="Short 01 video drop-in slot, 9:16">
+                    <div class="drop-slot-head">
+                      <span class="drop-slot-badge drop-slot-badge--red">Short 01</span>
+                      <span class="drop-slot-ratio">9:16</span>
+                    </div>
+                    <div class="drop-slot-body">
+                      <span class="drop-slot-title">Why They Walked In</span>
+                      <span class="drop-slot-meta">watch/videos.json</span>
+                    </div>
+                  </div>
+                  <h4>Start Here Cut</h4>
+                </article>
+
+                <article class="short-card">
+                  <div class="drop-slot drop-slot--dark drop-slot--9x16" role="img" aria-label="Short 02 video drop-in slot, 9:16">
+                    <div class="drop-slot-head">
+                      <span class="drop-slot-badge">Short 02</span>
+                      <span class="drop-slot-ratio">9:16</span>
+                    </div>
+                    <div class="drop-slot-body">
+                      <span class="drop-slot-title">Coach Wrapping Hands</span>
+                      <span class="drop-slot-meta">watch/videos.json</span>
+                    </div>
+                  </div>
+                  <h4>In Their Corner</h4>
+                </article>
+
+                <article class="short-card">
+                  <div class="drop-slot drop-slot--dark drop-slot--9x16" role="img" aria-label="Short 03 video drop-in slot, 9:16">
+                    <div class="drop-slot-head">
+                      <span class="drop-slot-badge">Short 03</span>
+                      <span class="drop-slot-ratio">9:16</span>
+                    </div>
+                    <div class="drop-slot-body">
+                      <span class="drop-slot-title">Gym Floor Training</span>
+                      <span class="drop-slot-meta">watch/videos.json</span>
+                    </div>
+                  </div>
+                  <h4>The Work Cut</h4>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Washington Gyms Fight-Card Ledger with Labeled Photo Slots -->
+      <section class="section" id="gyms-section" data-reveal aria-labelledby="gyms-heading">
+        <div class="wrap">
+          <div class="news-header">
             <h2 id="gyms-heading">Washington Gyms</h2>
+            <a class="text-link" href="/coaches/">All gyms &amp; coaches</a>
           </div>
           <div class="fight-ledger">
-            <article class="fight-row">
+            <article class="fight-row fight-row--media">
+              <div class="drop-slot drop-slot--4x3" role="img" aria-label="Summers Boxing Club photo drop-in slot, 4:3">
+                <div class="drop-slot-head">
+                  <span class="drop-slot-badge">Photo</span>
+                  <span class="drop-slot-ratio">4:3</span>
+                </div>
+                <div class="drop-slot-body">
+                  <span class="drop-slot-title">Summers Gym</span>
+                </div>
+              </div>
               <div class="fight-city">Arlington</div>
               <h3>Summers Boxing Club</h3>
               <p class="fight-desc">Coach Bret Summers. Amateur, pro, and Parkinson's boxing.</p>
@@ -158,7 +366,16 @@
               </div>
             </article>
 
-            <article class="fight-row">
+            <article class="fight-row fight-row--media">
+              <div class="drop-slot drop-slot--4x3" role="img" aria-label="Barron's Boxing photo drop-in slot, 4:3">
+                <div class="drop-slot-head">
+                  <span class="drop-slot-badge">Photo</span>
+                  <span class="drop-slot-ratio">4:3</span>
+                </div>
+                <div class="drop-slot-body">
+                  <span class="drop-slot-title">Barron's Gym</span>
+                </div>
+              </div>
               <div class="fight-city">Burlington</div>
               <h3>Barron's Boxing</h3>
               <p class="fight-desc">Sylvester "Doc" Barron &amp; Michelle Damrill. Junior and adult training.</p>
@@ -167,7 +384,16 @@
               </div>
             </article>
 
-            <article class="fight-row">
+            <article class="fight-row fight-row--media">
+              <div class="drop-slot drop-slot--4x3" role="img" aria-label="Nomad Boxing Club photo drop-in slot, 4:3">
+                <div class="drop-slot-head">
+                  <span class="drop-slot-badge">Photo</span>
+                  <span class="drop-slot-ratio">4:3</span>
+                </div>
+                <div class="drop-slot-body">
+                  <span class="drop-slot-title">Nomad Gym</span>
+                </div>
+              </div>
               <div class="fight-city">Seattle</div>
               <h3>Nomad Boxing Club</h3>
               <p class="fight-desc">Coach Manny Dunham. Youth mentorship, women's, and adult boxing.</p>
@@ -176,23 +402,21 @@
               </div>
             </article>
           </div>
-          <div class="actions">
-            <a class="text-link" href="/coaches/">All gyms &amp; coaches</a>
-          </div>
         </div>
       </section>
 
-      <!-- Beat 3: Stark Black Contact-Sheet Band - Glenn Singleton Jr. -->
-      <section class="section section-ink" data-reveal aria-labelledby="founder-heading">
+      <!-- Section 5: Stark Black Founder Band (Glenn Singleton Jr.) -->
+      <section class="section section-ink" id="founder-section" data-reveal aria-labelledby="founder-heading">
         <div class="wrap founder-spread">
-          <div class="contact-frame founder-portrait" data-founder-portrait aria-label="Glenn Singleton Jr. portrait frame">
+          <div class="contact-frame founder-portrait" data-founder-portrait aria-label="Glenn Singleton Jr. portrait drop-in slot, 4:5">
             <div class="doc-frame-top">
-              <span class="meta">Seattle, WA</span>
+              <span class="drop-slot-badge drop-slot-badge--red">Founder Portrait</span>
+              <span class="meta">4:5</span>
             </div>
             <div class="doc-frame-body">
-              <span class="meta">Founder</span>
+              <span class="meta">Photo Drop-In Slot</span>
               <h3>Glenn Singleton Jr.</h3>
-              <p class="fine">Drop in headshot via founder-data.json</p>
+              <p class="fine">Drop in approved portrait via founder/founder-data.json</p>
             </div>
           </div>
 
@@ -208,30 +432,8 @@
         </div>
       </section>
 
-      <!-- Beat 4: Full-Bleed Edge-to-Edge 50/50 Corner Split -->
-      <section class="corner-band" data-reveal aria-labelledby="corner-heading">
-        <div class="corner-split-full" id="home-lead-story">
-          <div class="corner-split-photo">
-            <img src="/assets/corner-gloves-bench.jpg" alt="Worn oxblood leather boxing gloves, rolled cotton hand wraps, and a brass ring bell on a wooden gym bench" width="1280" height="714">
-          </div>
-          <div class="corner-split-body">
-            <div class="feature-lead-main" style="padding:0;border:0;">
-              <div>
-                <h2 id="corner-heading" class="meta" style="color:var(--red);margin:0 0 10px;">The Corner</h2>
-                <h3>Why We Document the Beginning</h3>
-                <p class="body-copy">Most coverage arrives after the highlight reel. We start at the gym door.</p>
-              </div>
-              <div class="actions" style="margin-top:20px;">
-                <a class="btn btn-light" href="/blog/post.html?slug=why-we-document-the-beginning">Read</a>
-                <a class="btn" href="/blog/">All stories</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Beat 5: Mailing List Opt-In -->
-      <section class="participate-band" data-reveal aria-labelledby="participate-heading">
+      <!-- Section 6: Mailing List Opt-In (Raw Concrete Band) -->
+      <section class="participate-band" id="dispatch-section" data-reveal aria-labelledby="participate-heading">
         <div class="wrap participate-grid">
           <div>
             <h2 id="participate-heading">Get the dispatch.</h2>
@@ -291,25 +493,124 @@
   </div>
 
   <script>
-  (async () => {
+  (() => {
     const U = 'https://cyxdevcjycmffhmwxojh.supabase.co';
     const K = 'sb_publishable_PoqI-3PsCqewtJWJ0Z73Ag_5hIE0oKI';
     const H = { apikey: K, Authorization: 'Bearer ' + K };
     const esc = v => String(v ?? '').replace(/[&<>'"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[c]));
-    try {
-      const r = await fetch(U + '/rest/v1/future_champs_corner_posts?select=slug,title,dek,category,published_at,featured&order=published_at.desc&limit=5', { headers: H });
-      if (!r.ok) return;
-      const rows = await r.json();
-      if (!Array.isArray(rows) || !rows.length) return;
-      const lead = rows.find(x => x.featured) || rows[0];
-      const box = document.querySelector('#home-lead-story .feature-lead-main');
-      if (!box) return;
-      box.innerHTML =
-        '<div><h2 id="corner-heading" class="meta" style="color:var(--red);margin:0 0 10px;">The Corner</h2>' +
-        '<h3>' + esc(lead.title) + '</h3>' +
-        '<p class="body-copy">' + esc(lead.dek) + '</p></div>' +
-        '<div class="actions" style="margin-top:20px;"><a class="btn btn-light" href="/blog/post.html?slug=' + encodeURIComponent(lead.slug) + '">Read</a><a class="btn" href="/blog/">All stories</a></div>';
-    } catch (_) {}
+    const fmtDate = v => {
+      try { return new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'short', day: 'numeric' }).format(new Date(v)); }
+      catch (_) { return ''; }
+    };
+    const normLane = r => String(r.lane || r.category || 'start-here').toLowerCase().trim().replace(/\s+/g, '-');
+
+    let posts = [];
+    let activeLane = 'all';
+
+    function renderSlot(post, isLead) {
+      const imgUrl = post.image_url || (post.metadata && post.metadata.image_url) || '';
+      if (imgUrl) {
+        return '<div class="drop-slot drop-slot--16x9"><img src="' + esc(imgUrl) + '" alt="' + esc(post.title) + '" loading="lazy"></div>';
+      }
+      const badge = isLead ? '<span class="drop-slot-badge drop-slot-badge--red">Lead Story Photo</span>' : '<span class="drop-slot-badge">Story Photo</span>';
+      const label = post.photo_label || (isLead ? 'Beginning Fighter or Gym Doorway Still' : 'Real Documentary Still for This Story');
+      return '<div class="drop-slot drop-slot--16x9" role="img" aria-label="Story photo drop-in slot, 16:9">' +
+        '<div class="drop-slot-head">' + badge + '<span class="drop-slot-ratio">16:9</span></div>' +
+        '<div class="drop-slot-body"><span class="drop-slot-title">' + esc(label) + '</span>' +
+        '<span class="drop-slot-meta">Drop in image_url via blog/posts.json</span></div></div>';
+    }
+
+    function renderCorner() {
+      const leadBox = document.getElementById('home-lead-story');
+      const gridBox = document.getElementById('home-news-grid');
+      if (!leadBox || !gridBox || !posts.length) return;
+
+      const filtered = activeLane === 'all' ? posts : posts.filter(p => normLane(p) === activeLane);
+      if (!filtered.length) {
+        leadBox.hidden = true;
+        gridBox.innerHTML = '<p class="fine">No stories published in this lane yet. Stories appear here after factual and consent review.</p>';
+        return;
+      }
+
+      const lead = activeLane === 'all' ? (filtered.find(x => x.featured) || filtered[0]) : filtered[0];
+      const rest = filtered.filter(x => x.slug !== lead.slug);
+
+      leadBox.hidden = false;
+      leadBox.innerHTML =
+        renderSlot(lead, true) +
+        '<div class="news-lead-body">' +
+        '<div class="news-kicker"><span class="lane-tag">' + esc(String(lead.category || 'The Corner').replaceAll('-', ' ')) + '</span>' +
+        (lead.published_at ? '<span class="date-tag">' + esc(fmtDate(lead.published_at)) + '</span>' : '') + '</div>' +
+        '<h3><a href="/blog/post.html?slug=' + encodeURIComponent(lead.slug) + '">' + esc(lead.title) + '</a></h3>' +
+        '<p class="body-copy">' + esc(lead.dek) + '</p>' +
+        '<div class="actions" style="margin-top:6px;"><a class="btn btn-light" href="/blog/post.html?slug=' + encodeURIComponent(lead.slug) + '">Read story</a>' +
+        '<a class="btn" href="/blog/">All stories</a></div></div>';
+
+      const cards = rest.slice(0, 3).map(p => {
+        const mins = p.reading_time_minutes ? p.reading_time_minutes + ' min read' : 'Editorial dispatch';
+        return '<article class="news-card">' +
+          renderSlot(p, false) +
+          '<div class="news-kicker"><span class="lane-tag">' + esc(String(p.category || 'The Corner').replaceAll('-', ' ')) + '</span>' +
+          (p.published_at ? '<span class="date-tag">' + esc(fmtDate(p.published_at)) + '</span>' : '') + '</div>' +
+          '<h3><a href="/blog/post.html?slug=' + encodeURIComponent(p.slug) + '">' + esc(p.title) + '</a></h3>' +
+          '<p>' + esc(p.dek) + '</p>' +
+          '<div class="news-card-foot"><span class="fine">' + esc(mins) + '</span>' +
+          '<a class="text-link" href="/blog/post.html?slug=' + encodeURIComponent(p.slug) + '">Read</a></div>' +
+          '</article>';
+      });
+
+      if (activeLane === 'all' && cards.length < 3) {
+        cards.push(
+          '<article class="news-card">' +
+          '<div class="drop-slot drop-slot--16x9" role="img" aria-label="Next story photo drop-in slot, 16:9">' +
+          '<div class="drop-slot-head"><span class="drop-slot-badge">Next Story Photo</span><span class="drop-slot-ratio">16:9</span></div>' +
+          '<div class="drop-slot-body"><span class="drop-slot-title">Next Approved Gym or Fighter Story</span><span class="drop-slot-meta">Auto-fills when published to blog/posts.json</span></div></div>' +
+          '<div class="news-kicker"><span class="lane-tag">Ringside</span><span class="date-tag">Open slot</span></div>' +
+          '<h3><a href="/get-involved/">Suggest a Washington Gym or Coach Story</a></h3>' +
+          '<p>Know a beginning fighter or local coach worth documenting? Send a tip.</p>' +
+          '<div class="news-card-foot"><span class="fine">18+ intake</span><a class="text-link" href="/get-involved/">Submit tip</a></div></article>'
+        );
+      }
+
+      gridBox.innerHTML = cards.join('');
+    }
+
+    document.querySelectorAll('[data-home-lane]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeLane = btn.dataset.homeLane || 'all';
+        document.querySelectorAll('[data-home-lane]').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+        renderCorner();
+      });
+    });
+
+    async function loadCorner() {
+      let localRows = [];
+      let remoteRows = [];
+      try {
+        const r = await fetch('/blog/posts.json');
+        if (r.ok) localRows = await r.json();
+      } catch (_) {}
+      try {
+        const r = await fetch(U + '/rest/v1/future_champs_corner_posts?select=slug,title,dek,category,published_at,featured,metadata&order=published_at.desc&limit=8', { headers: H });
+        if (r.ok) {
+          const rows = await r.json();
+          if (Array.isArray(rows)) {
+            remoteRows = rows.map(x => ({
+              ...x,
+              reading_time_minutes: x.metadata && x.metadata.reading_time_minutes ? x.metadata.reading_time_minutes : 3
+            }));
+          }
+        }
+      } catch (_) {}
+
+      const map = new Map();
+      for (const p of localRows) if (p && p.slug) map.set(p.slug, p);
+      for (const p of remoteRows) if (p && p.slug) map.set(p.slug, p);
+      posts = [...map.values()].sort((a, b) => new Date(b.published_at || 0) - new Date(a.published_at || 0));
+      if (posts.length) renderCorner();
+    }
+
+    loadCorner();
   })();
   </script>
 </body>

@@ -207,3 +207,16 @@ Every agent must append one entry on arrival and one exit note before leaving. N
 - Rollback: Revert PR/branch or switch `netlify.toml` back to `command = "bash scripts/build-coming-soon.sh"` and `publish = "dist-preview"`.
 - Next action: Independently review and merge the PR, deploy to Netlify (`5bbdaebc-7ad1-48ed-b4c7-9ef113d63de6`), and run a live smoke test on `https://futurechamps.netlify.app/` to achieve PRODUCTION VERIFIED.
 - Beads updated: No.
+
+---
+## 2026-12-07 — Cook v5.0 Full-Page Hero, Pacific Northwest Editorial Wireframe & Labeled Drop-In Slots
+- **MODE:** BUILD + VERIFY (Cook Loop Rounds 1 & 2)
+- **Changes:**
+  - Removed AI-generated images (`assets/hero-ring-corner.jpg`, `assets/corner-gloves-bench.jpg`) and build-script references.
+  - Built full-page hero (`min-height: calc(100svh - 68px)`) with labeled 16:9 drop-in media viewfinder (`Seattle · Pacific Northwest`) and preserved auto-play fight-scene cinematic intro (`[data-cinema]`).
+  - Built Pacific Northwest editorial wireframe on `index.html`: filterable `The Corner` lead + 3-column story grid with per-story `photo_label` drop-in slots (`blog/posts.json` + Supabase), `Watch` Anchor + 3 vertical Shorts drop-in shelf (`watch/videos.json`), `Washington Gyms` fight-card ledger with `4:3` gym photo slots, stark black `Glenn Singleton Jr.` founder band, and raw concrete `Get the dispatch` Netlify Form band.
+  - Aligned `/blog/`, `/watch/`, and `/fighters/` with the same `.drop-slot` component.
+  - Verified Round 8 SVG wordmark (`/assets/future-champs-round8.svg`) across header, footer, and opening film.
+- **Verification:** `bash scripts/build-site.sh` passed; 0 em/en-dashes; 0 fake image refs; Playwright Chromium verified 0px overflow across `320×568` through `1440×900`, auto-play intro + `Skip intro`, lane filters, and visual inspection of desktop & mobile renders.
+- **Rollback:** `scripts/build-coming-soon.sh` intact; `git revert HEAD` restores Cook v4.1.
+- **Next Action:** Run section-by-section human copy edit with the owner to remove any remaining AI writing.
