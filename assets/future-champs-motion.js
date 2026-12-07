@@ -262,11 +262,17 @@
       if (running && event.key === 'Escape') finish();
     });
 
-    // Respect first-visit editorial access: intro plays on explicit ?intro or Replay click,
-    // so the publication is immediately readable without blocking visitors.
-    if (replay) replay.hidden = false;
-    if (!reducedMotion && !saveData && new URLSearchParams(window.location.search).has('intro')) {
+    // Auto-play cinematic intro (Seattle -> fight scene -> pickup -> Round 8 title)
+    // once per session on first visit, or anytime via ?intro or footer Replay.
+    // Still immediately skips for prefers-reduced-motion or Save-Data connections.
+    let played = false;
+    try {
+      played = sessionStorage.getItem('fcIntroPlayed') === '1';
+    } catch (_) {}
+    if (!reducedMotion && !saveData && (!played || new URLSearchParams(window.location.search).has('intro'))) {
       play();
+    } else if (replay) {
+      replay.hidden = false;
     }
   }
 })();
