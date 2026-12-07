@@ -6,15 +6,18 @@
 :root {
   color-scheme: light;
   --bg: #ffffff;
-  --bg-elevated: #ececec;
+  --bg-elevated: #f3f5f6;
   --bg-card: #ffffff;
-  --ink: #0a0a0a;
-  --ink-soft: #262626;
-  --muted: #525252;
-  --red: #d91627;
-  --red-hover: #b3101f;
-  --line: #0a0a0a;
-  --line-soft: rgba(10, 10, 10, 0.16);
+  --ink: #111820;
+  --ink-soft: #2e3b46;
+  --muted: #556470;
+  --slate: #16222a;
+  --slate-soft: #22323d;
+  --pine: #1e4d3b;
+  --red: #c81d25;
+  --red-hover: #a5151c;
+  --line: #1c2730;
+  --line-soft: rgba(17, 24, 32, 0.16);
   --font-display: "Barlow Condensed", "Archivo Narrow", "Arial Narrow", Impact, sans-serif;
   --font-serif: "Barlow Condensed", "Archivo Narrow", "Arial Narrow", Impact, sans-serif;
   --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
@@ -496,11 +499,11 @@ button {
 
 /* Single Kinetic Boxing Ticker (Max 1 per page, reduced-motion safe) */
 .boxing-ticker {
-  background: var(--ink);
+  background: var(--slate);
   color: #ffffff;
-  border-bottom: 2px solid var(--ink);
+  border-bottom: 2px solid var(--line);
   overflow: hidden;
-  padding: 14px 0;
+  padding: 13px 0;
 }
 
 .ticker-track {
@@ -1535,21 +1538,21 @@ body.drawer-open {
   box-shadow: 0 10px 0 var(--ink);
 }
 
-/* Deliberate High-Contrast Black Editorial Band (Founder - Glenn Singleton Jr.) */
+/* Deliberate Pacific Northwest Evergreen Slate Editorial Band (Founder - Glenn Singleton Jr.) */
 .section-ink {
-  background: var(--ink);
+  background: #182b24;
   color: #ffffff;
-  border-bottom: 2px solid var(--ink);
+  border-bottom: 2px solid var(--line);
 }
 
 .section-ink .body-copy,
 .section-ink .lead,
 .section-ink .fine {
-  color: #d4d4d4;
+  color: #dce5e1;
 }
 
 .section-ink .meta {
-  color: #a3a3a3;
+  color: #a9bdb5;
 }
 
 .section-ink .founder-quote {
@@ -1565,7 +1568,7 @@ body.drawer-open {
 
 .section-ink .btn:hover {
   background: #ffffff;
-  color: var(--ink);
+  color: #182b24;
   box-shadow: 4px 4px 0 var(--red);
 }
 
@@ -1578,13 +1581,13 @@ body.drawer-open {
 .section-ink .btn-light:hover {
   background: #ffffff;
   border-color: #ffffff;
-  color: var(--ink);
+  color: #182b24;
   box-shadow: 4px 4px 0 var(--red);
 }
 
 .contact-frame {
   position: relative;
-  background: #141414;
+  background: #203830;
   border: 2px solid rgba(255, 255, 255, 0.28);
   padding: clamp(24px, 3.5vw, 38px);
   min-height: 410px;
@@ -1684,20 +1687,20 @@ body.drawer-open {
    Zero fake pictures. Every photo & video placement is a drop-in viewfinder.
    ========================================================================== */
 
-/* Full-Page Hero (100svh minus sticky nav) */
+/* Full-Page Hero (100svh minus sticky nav) — PNW Puget Slate Media Stage + Daylight White Title Bar */
 .hero-full {
   position: relative;
   min-height: calc(100svh - var(--nav-h));
-  background: #0a0a0a;
+  background: var(--slate);
   color: #ffffff;
-  border-bottom: 2px solid var(--ink);
+  border-bottom: 2px solid var(--line);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   overflow: hidden;
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
   background-size: 96px 96px;
 }
 
@@ -1746,13 +1749,13 @@ body.drawer-open {
   gap: 10px;
   padding: 8px 14px;
   border: 1px solid rgba(255, 255, 255, 0.28);
-  background: rgba(10, 10, 10, 0.85);
+  background: rgba(22, 34, 42, 0.85);
   font-family: var(--font-display);
   font-size: 0.9rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #e5e5e5;
+  color: #e2e8ec;
 }
 
 .hero-slot-spec strong {
@@ -1773,8 +1776,8 @@ body.drawer-open {
   align-items: center;
   gap: 6px;
   padding: 18px 28px;
-  border: 1px dashed rgba(255, 255, 255, 0.32);
-  background: rgba(10, 10, 10, 0.72);
+  border: 1px dashed rgba(255, 255, 255, 0.38);
+  background: rgba(22, 34, 42, 0.78);
   max-width: min(560px, 100%);
 }
 
@@ -1784,7 +1787,7 @@ body.drawer-open {
   font-weight: 800;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--red);
+  color: #ff6b72;
 }
 
 .hero-slot-box .slot-label {
@@ -1799,15 +1802,16 @@ body.drawer-open {
 
 .hero-slot-box .slot-file {
   font-size: 0.84rem;
-  color: #a3a3a3;
+  color: #c2cfd8;
 }
 
 .hero-full-bottom {
   position: relative;
   z-index: 3;
-  border-top: 1px solid rgba(255, 255, 255, 0.2);
-  background: linear-gradient(to top, #0a0a0a 72%, rgba(10, 10, 10, 0.84));
-  padding: clamp(28px, 4vw, 52px) 0 clamp(32px, 4.5vw, 56px);
+  border-top: 2px solid var(--line);
+  background: #ffffff;
+  color: var(--ink);
+  padding: clamp(26px, 3.6vw, 44px) 0 clamp(28px, 4vw, 48px);
 }
 
 .hero-full-grid {
@@ -1819,37 +1823,37 @@ body.drawer-open {
 
 .hero-full h1 {
   font-family: var(--font-display);
-  font-size: clamp(3rem, 7.6vw, 7.4rem);
+  font-size: clamp(2.9rem, 7.2vw, 7rem);
   font-weight: 800;
   line-height: 0.88;
   letter-spacing: -0.025em;
   text-transform: uppercase;
-  color: #ffffff;
-  margin: 14px 0 0;
+  color: var(--ink);
+  margin: 0;
   overflow-wrap: break-word;
 }
 
 .hero-full-aside {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 18px;
 }
 
 .hero-full-aside .lead {
-  color: #e5e5e5;
+  color: var(--ink-soft);
   max-width: 40ch;
 }
 
 .hero-full .btn {
-  background: transparent;
-  border-color: #ffffff;
-  color: #ffffff;
+  background: #ffffff;
+  border-color: var(--ink);
+  color: var(--ink);
 }
 
 .hero-full .btn:hover {
-  background: #ffffff;
-  border-color: #ffffff;
-  color: var(--ink);
+  background: var(--slate);
+  border-color: var(--slate);
+  color: #ffffff;
   box-shadow: 4px 4px 0 var(--red);
 }
 
@@ -1860,9 +1864,9 @@ body.drawer-open {
 }
 
 .hero-full .btn-primary:hover {
-  background: #ffffff;
-  border-color: #ffffff;
-  color: var(--ink);
+  background: var(--slate);
+  border-color: var(--slate);
+  color: #ffffff;
   box-shadow: 4px 4px 0 var(--red);
 }
 
@@ -1870,8 +1874,8 @@ body.drawer-open {
 .drop-slot {
   position: relative;
   width: 100%;
-  background: #ececec;
-  border: 2px solid var(--ink);
+  background: #eef2f4;
+  border: 1.5px solid var(--line);
   padding: 18px 20px;
   display: flex;
   flex-direction: column;
@@ -1879,8 +1883,8 @@ body.drawer-open {
   gap: 14px;
   overflow: hidden;
   background-image:
-    linear-gradient(to right, rgba(10, 10, 10, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(10, 10, 10, 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgba(22, 34, 42, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 34, 42, 0.05) 1px, transparent 1px);
   background-size: 32px 32px;
 }
 
@@ -1903,17 +1907,17 @@ body.drawer-open {
 .drop-slot::after {
   bottom: 8px;
   right: 8px;
-  border-bottom: 2px solid var(--ink);
-  border-right: 2px solid var(--ink);
+  border-bottom: 2px solid var(--slate);
+  border-right: 2px solid var(--slate);
 }
 
 .drop-slot--dark {
-  background-color: #141414;
-  border-color: rgba(255, 255, 255, 0.25);
+  background-color: #1d2c36;
+  border-color: var(--slate);
   color: #ffffff;
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
 }
 
 .drop-slot--dark::after {
