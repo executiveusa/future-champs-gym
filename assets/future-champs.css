@@ -1514,3 +1514,166 @@ body.drawer-open {
     transform: none !important;
   }
 }
+
+/* Art of Reduction & Taste Upgrade (v4.1) — Swiss Print Discipline
+   Kill repetitive static offset shadows; add stark black Founder band & full-bleed Corner split. */
+.doc-frame,
+.corner-split,
+.feature-lead,
+.editorial-panel,
+.gym-aside,
+.pillar-cell,
+.story-card,
+.coverage-item,
+.form-card {
+  box-shadow: none;
+}
+
+.story-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 0 var(--ink);
+}
+
+/* Deliberate High-Contrast Black Editorial Band (Founder - Glenn Singleton Jr.) */
+.section-ink {
+  background: var(--ink);
+  color: #ffffff;
+  border-bottom: 2px solid var(--ink);
+}
+
+.section-ink .body-copy,
+.section-ink .lead,
+.section-ink .fine {
+  color: #d4d4d4;
+}
+
+.section-ink .meta {
+  color: #a3a3a3;
+}
+
+.section-ink .founder-quote {
+  color: #ffffff;
+  border-left-color: var(--red);
+}
+
+.section-ink .btn {
+  background: transparent;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.section-ink .btn:hover {
+  background: #ffffff;
+  color: var(--ink);
+  box-shadow: 4px 4px 0 var(--red);
+}
+
+.section-ink .btn-light {
+  background: var(--red);
+  border-color: var(--red);
+  color: #ffffff;
+}
+
+.section-ink .btn-light:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: var(--ink);
+  box-shadow: 4px 4px 0 var(--red);
+}
+
+.contact-frame {
+  position: relative;
+  background: #141414;
+  border: 2px solid rgba(255, 255, 255, 0.28);
+  padding: clamp(24px, 3.5vw, 38px);
+  min-height: 410px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.contact-frame::before {
+  content: "+";
+  position: absolute;
+  top: 14px;
+  left: 16px;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--red);
+  line-height: 1;
+}
+
+.contact-frame::after {
+  content: "+";
+  position: absolute;
+  bottom: 14px;
+  right: 16px;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.45);
+  line-height: 1;
+}
+
+.contact-frame.has-photo {
+  padding: 0;
+  border-color: rgba(255, 255, 255, 0.28);
+  overflow: hidden;
+}
+
+.contact-frame.has-photo::before,
+.contact-frame.has-photo::after {
+  display: none;
+}
+
+.contact-frame h3 {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 3.6vw, 3.1rem);
+  font-weight: 800;
+  line-height: 0.92;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin: 8px 0 6px;
+}
+
+/* Full-Bleed Edge-to-Edge Corner Split */
+.corner-band {
+  border-bottom: 2px solid var(--ink);
+}
+
+.corner-split-full {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  background: #ffffff;
+}
+
+.corner-split-full .corner-split-photo {
+  border-right: 2px solid var(--ink);
+  min-height: 460px;
+}
+
+.corner-split-full .corner-split-body {
+  padding: clamp(36px, 5vw, 72px) max(24px, calc((100vw - 1360px) / 2 + 28px)) clamp(36px, 5vw, 72px) clamp(28px, 4.5vw, 64px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+}
+
+@media (max-width: 960px) {
+  .corner-split-full {
+    grid-template-columns: 1fr;
+  }
+  .corner-split-full .corner-split-photo {
+    border-right: 0;
+    border-bottom: 2px solid var(--ink);
+    min-height: 280px;
+  }
+  .corner-split-full .corner-split-body {
+    padding: 36px 24px;
+  }
+  .contact-frame {
+    min-height: 280px;
+  }
+}
