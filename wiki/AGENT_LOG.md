@@ -220,3 +220,13 @@ Every agent must append one entry on arrival and one exit note before leaving. N
 - **Verification:** `bash scripts/build-site.sh` passed; 0 em/en-dashes; 0 fake image refs; Playwright Chromium verified 0px overflow across `320×568` through `1440×900`, auto-play intro + `Skip intro`, lane filters, and visual inspection of desktop & mobile renders.
 - **Rollback:** `scripts/build-coming-soon.sh` intact; `git revert HEAD` restores Cook v4.1.
 - **Next Action:** Run section-by-section human copy edit with the owner to remove any remaining AI writing.
+
+---
+## 2026-12-08 — Pacific Northwest Palette + Section-by-Section Human Copy Pass (Sections 1–7)
+- **MODE:** BUILD + VERIFY (Art of Reduction + Show Me)
+- **Changes:**
+  - Replaced heavy black palette with Pacific Northwest Daylight White (`#FFFFFF`), Puget Mist (`#F3F5F6`), Puget Slate (`#16222A`), Evergreen Slate (`#182B24`), and Corner Crimson (`#C81D25`), with a daylight white editorial title bar on the full-page hero.
+  - Completed owner-approved section-by-section copy edit across Sections 1–7 of `index.html`, `blog/posts.json`, `watch/index.html`, and `founder/founder-data.json`: removed slogan triads, replaced AI phrasing with direct owner-approved copy, and turned Glenn's founder quote into a clear client drop-in prompt (`"Your words here"`).
+- **Verification:** `bash scripts/build-site.sh` + Playwright headless Chromium (`320px`, `390px`, `1440px`, 0px overflow, 0 em/en-dashes, 0 fake images).
+- **Rollback:** `git revert HEAD` or `scripts/build-coming-soon.sh`.
+- **Next Action:** Drop real approved documentary photos, Glenn's portrait/quote, and Anchor 001 video into the labeled JSON slots when ready.
