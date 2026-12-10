@@ -2790,6 +2790,14 @@ html[data-theme="dark"] .header-actions .btn-primary:hover {
   }
 }
 
+html[data-theme="dark"] .nav-toggle,
+html[data-theme="dark"] .mobile-drawer-close {
+  background: var(--red);
+  border-color: var(--red);
+  color: #ffffff;
+}
+
+
 
 
 
