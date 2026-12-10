@@ -12,7 +12,7 @@ Canonical studio brand deliverables for **Future Champs** (Seattle · Pacific No
 | `04_COLORS/` | `tokens.json` (W3C + print CMYK) + `tokens.css` (Light & Dark) | Figma import, CSS variables, print & motion palettes |
 | `05_SOCIAL_AND_BROADCAST/` | `og-share-1200x630.png`, `youtube-banner-2560x1440.png`, `avatar-profile-1080x1080.png`, transparent `lower-third-broadcast-1920x1080.png`, `broadcast-bug-watermark.{svg,png}` | Social profiles, OpenGraph cards, Premiere / DaVinci Resolve overlays |
 | `06_FAVICONS/` | `favicon.svg`, `favicon-32x32.png`, `apple-touch-icon-180x180.png`, `icon-512x512.png` | Browser tabs, iOS home screen bookmarks |
-| `07_MOTION/` | `shorts-wordmark-outro.html` (HyperFrames 9:16 · 60fps · 3.0s deterministic outro) + `README.md` | Standard end-card reveal after every vertical Short |
+| `07_MOTION/` | `shorts-wordmark-outro.html` (HyperFrames 9:16 · 60fps · 3.8s all-black outro), `vegas-fight-bell.wav` (open-source 44.1kHz stereo spun-brass bell), `generate_vegas_bell.py`, `README.md` | Standard end-card reveal + fight bell audio after every vertical Short |
 | `future-champs-brand-kit-v1.zip` | Complete packaged ZIP of all folders above | Client / partner / designer handoff |
 
 ## Non-Negotiable Brand Rules
