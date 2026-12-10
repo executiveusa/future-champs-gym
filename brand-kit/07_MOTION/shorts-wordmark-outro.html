@@ -345,14 +345,14 @@
         el.style.transform = `translateY(${offset.toFixed(1)}px)`;
       });
 
-      // 6. Metallic specular light glint sweeping diagonally across FUTURE & CHAMPS (1.05 -> 1.95s)
-      const gSweep = easeOutCubic(prog(t, 1.05, 0.90));
-      const x1 = -40 + gSweep * 165;
-      const x2 = x1 + 40;
-      glintF.setAttribute('x1', x1.toFixed(1) + '%');
-      glintF.setAttribute('x2', x2.toFixed(1) + '%');
-      glintC.setAttribute('x1', (x1 - 12).toFixed(1) + '%');
-      glintC.setAttribute('x2', (x2 - 12).toFixed(1) + '%');
+      // 6. Single continuous metallic light glint sweeping across FUTURE & CHAMPS (0.95 -> 1.85s)
+      const gSweep = easeOutCubic(prog(t, 0.95, 0.90));
+      const fx1 = -700 + gSweep * 3200;
+      glintF.setAttribute('x1', fx1.toFixed(0));
+      glintF.setAttribute('x2', (fx1 + 620).toFixed(0));
+      const cx1 = 1300 + gSweep * 3800;
+      glintC.setAttribute('x1', cx1.toFixed(0));
+      glintC.setAttribute('x2', (cx1 + 720).toFixed(0));
 
       // 7. Seattle pill & URL lock-in
       const pp = easeOutExpo(prog(t, 0.85, 0.45));
