@@ -410,4 +410,11 @@
   } catch (_) {}
   applyTheme(savedTheme);
   if (savedLang === 'es') applyLang('es');
+
+  const headerEl = document.querySelector('.site-header');
+  if (headerEl) {
+    const syncScroll = () => headerEl.classList.toggle('is-scrolled', window.scrollY > 12);
+    window.addEventListener('scroll', syncScroll, { passive: true });
+    syncScroll();
+  }
 })();

@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Future Champs — Brand Kit (COLLINS Spec)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f4f6f7;
+      --elevated: #e9edf0;
+      --card: #ffffff;
+      --ink: #111820;
+      --ink-soft: #2e3b46;
+      --muted: #556470;
+      --slate: #16222a;
+      --pine: #182b24;
+      --red: #c81d25;
+      --line: rgba(17, 24, 32, 0.14);
+      --display: "Barlow Condensed", Impact, sans-serif;
+      --sans: "IBM Plex Sans", -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.55; }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+    header { background: var(--slate); color: #fff; padding: 52px 0 44px; border-bottom: 3px solid var(--red); }
+    .eyebrow { font-family: var(--display); font-size: 0.9rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #ff6b72; }
+    h1 { font-family: var(--display); font-size: clamp(2.8rem, 6vw, 5rem); font-weight: 800; line-height: 0.92; text-transform: uppercase; margin: 10px 0 14px; }
+    .lead { color: #d0dce3; max-width: 58ch; font-size: 1.05rem; margin: 0; }
+    section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+    h2 { font-family: var(--display); font-size: clamp(1.9rem, 3.6vw, 2.8rem); font-weight: 800; text-transform: uppercase; margin: 0 0 22px; letter-spacing: -0.01em; }
+    .swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 16px; }
+    .swatch { background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: 0 8px 24px rgba(17,24,32,0.06); }
+    .swatch-chip { height: 104px; display: flex; align-items: flex-end; padding: 12px; font-family: var(--display); font-size: 0.85rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+    .swatch-meta { padding: 14px; }
+    .swatch-name { font-weight: 700; font-size: 0.95rem; }
+    .swatch-hex { font-family: ui-monospace, SFMono-Regular, monospace; font-size: 0.82rem; color: var(--muted); margin-top: 2px; }
+    .swatch-role { font-size: 0.82rem; color: var(--ink-soft); margin-top: 6px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 26px; box-shadow: 0 8px 24px rgba(17,24,32,0.06); }
+    .card--dark { background: #0e151b; color: #f1f5f8; border-color: rgba(241,245,248,0.16); }
+    .card--pine { background: var(--pine); color: #fff; border-color: rgba(255,255,255,0.16); }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .pill { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 24px; border-radius: 9999px; font-family: var(--display); font-size: 0.98rem; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; border: 1.5px solid var(--ink); }
+    .pill--ink { background: var(--ink); color: #fff; }
+    .pill--red { background: var(--red); border-color: var(--red); color: #fff; }
+    .pill--ghost { background: #fff; color: var(--ink); }
+    .pill--util { min-height: 40px; padding: 0 14px; font-size: 0.88rem; }
+    .type-row { padding: 18px 0; border-top: 1px solid var(--line); }
+    .type-row:first-child { border-top: 0; padding-top: 0; }
+    code { background: var(--elevated); padding: 2px 6px; border-radius: 6px; font-size: 0.85em; }
+    .card--dark code { background: rgba(255,255,255,0.1); color: #fff; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">Future Champs · Brand Identity &amp; Design System · Seattle, WA</div>
+      <h1>Every Fighter Starts Somewhere.</h1>
+      <p class="lead">Pacific Northwest documentary boxing brand system: Round 8 Four display identity, daylight-first Puget Slate &amp; Evergreen palette, oval pill UI, bilingual EN/ES support, and Apple iOS tactile craft.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>01 · Color System (Pacific Northwest Light &amp; Dark)</h2>
+      <div class="swatches">
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#f4f6f7;color:#111820;border-bottom:1px solid #e2e6ea;">Daylight Base</div>
+          <div class="swatch-meta">
+            <div class="swatch-name">Puget Mist</div>
+            <div class="swatch-hex">#F4F6F7</div>
+            <div class="swatch-role">Primary light canvas. Softened off-white with zero glare.</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#e9edf0;color:#111820;border-bottom:1px solid #d7dde2;">Secondary Band</div>
+          <div class="swatch-meta">
+            <div class="swatch-name">Overcast Mist</div>
+            <div class="swatch-hex">#E9EDF0</div>
+            <div class="swatch-role">Alternating editorial bands (Watch, Dispatch).</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#111820;color:#ffffff;">Primary Ink</div>
+          <div class="swatch-meta">
+            <div class="swatch-name">Deep Ink</div>
+            <div class="swatch-hex">#111820</div>
+            <div class="swatch-role">Headlines, nav CTA on light, WCAG AAA contrast.</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#16222a;color:#ffffff;">Media Stage</div>
+          <div class="swatch-meta">
+            <div class="swatch-name">Puget Slate</div>
+            <div class="swatch-hex">#16222A</div>
+            <div class="swatch-role">Hero viewfinder, video slots, kinetic ticker.</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#182b24;color:#ffffff;">Founder Band</div>
+          <div class="swatch-meta">
+            <div class="swatch-name">Evergreen Slate</div>
+            <div class="swatch-hex">#182B24</div>
+            <div class="swatch-role">Glenn Singleton Jr. founder &amp; TOJO story anchor.</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#c81d25;color:#ffffff;">Signal Accent</div>
+          <div class="swatch-meta">
+            <div class="swatch-name">Corner Crimson</div>
+            <div class="swatch-hex">#C81D25</div>
+            <div class="swatch-role">Primary CTAs, live tags, accent periods. Max 10% area.</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#0e151b;color:#f1f5f8;">Dark Mode</div>
+          <div class="swatch-meta">
+            <div class="swatch-name">Sound Midnight</div>
+            <div class="swatch-hex">#0E151B</div>
+            <div class="swatch-role">Dark mode canvas paired with #1A2730 cards.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>02 · Typography System</h2>
+      <div class="card">
+        <div class="type-row">
+          <div class="eyebrow" style="color:var(--red);">Display · Self-Hosted Custom Font</div>
+          <div style="font-family:var(--display);font-size:2.6rem;font-weight:800;line-height:0.94;text-transform:uppercase;margin:6px 0;">Round 8 Four — /assets/fonts/round8-four.otf</div>
+          <p style="margin:0;color:var(--muted);">Used on hero H1, page H1, and major section headers, paired with the pure vector <code>future-champs-round8.svg</code> wordmark.</p>
+        </div>
+        <div class="type-row">
+          <div class="eyebrow" style="color:var(--red);">UI &amp; Navigation · Condensed Sans</div>
+          <div style="font-family:var(--display);font-size:1.5rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;margin:6px 0;">Barlow Condensed 700 / 800 — THE CORNER · WATCH · GYMS · FOUNDER</div>
+          <p style="margin:0;color:var(--muted);">Uppercase navigation, oval pill buttons, filter tabs, and metadata kickers.</p>
+        </div>
+        <div class="type-row">
+          <div class="eyebrow" style="color:var(--red);">Editorial Body · Neutral Sans</div>
+          <div style="font-size:1.05rem;margin:6px 0;color:var(--ink-soft);">IBM Plex Sans 400 / 500 / 600 — Built for long-form documentary stories, gym facts, and effortless mobile reading at 16px+.</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>03 · Oval Pill UI &amp; Apple iOS Motion Physics</h2>
+      <div class="grid-2">
+        <div class="card">
+          <div class="eyebrow" style="color:var(--red);">Component Geometry</div>
+          <p style="margin:8px 0 0;color:var(--ink-soft);">Zero harsh square boxes. Buttons, nav links, filter tabs, badges, and dispatch inputs use <code>9999px</code> pills; cards &amp; drop-in media frames use <code>18px-20px</code> radii with <code>1px</code> hairlines.</p>
+          <div class="pill-row">
+            <span class="pill pill--ink">Suggest a story</span>
+            <span class="pill pill--red">Read The Corner</span>
+            <span class="pill pill--ghost">Explore gyms</span>
+            <span class="pill pill--ghost pill--util">ES</span>
+            <span class="pill pill--ghost pill--util">Dark</span>
+          </div>
+        </div>
+        <div class="card card--dark">
+          <div class="eyebrow">Apple iPhone &amp; Spring Physics</div>
+          <ul style="margin:12px 0 0;padding-left:18px;color:#c8d4dc;font-size:0.94rem;">
+            <li><strong>Spring Curve:</strong> <code>cubic-bezier(0.22, 1, 0.36, 1)</code></li>
+            <li><strong>Tactile Press:</strong> <code>transform: scale(0.97)</code> on <code>:active</code></li>
+            <li><strong>Frosted Header:</strong> <code>backdrop-filter: blur(16px)</code> + scroll shadow</li>
+            <li><strong>iOS Safe Areas:</strong> <code>viewport-fit=cover</code> + <code>env(safe-area-inset-*)</code> + <code>100dvh</code></li>
+            <li><strong>Touch Bar:</strong> <code>&gt;= 44px</code> targets, <code>16px+</code> inputs (no iOS zoom)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

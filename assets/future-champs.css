@@ -2797,6 +2797,62 @@ html[data-theme="dark"] .mobile-drawer-close {
   color: #ffffff;
 }
 
+/* ==========================================================================
+   ROUND 8 FOUR DISPLAY FONT + APPLE-LEVEL MICRO-INTERACTIONS (COLLINS SPEC)
+   ========================================================================== */
+@font-face {
+  font-family: "Round 8 Four";
+  src: url("/assets/fonts/round8-four.otf") format("opentype");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-round8: "Round 8 Four", "Barlow Condensed", Impact, sans-serif;
+}
+
+.hero-full h1,
+.page-hero h1,
+.news-header h2,
+.section-heading h2,
+.participate-grid h2,
+#founder-heading,
+#ch5-heading {
+  font-family: var(--font-round8);
+  letter-spacing: 0.01em;
+}
+
+/* Apple Scroll-Elevated Frosted Header */
+.site-header.is-scrolled {
+  box-shadow: 0 8px 28px rgba(17, 24, 32, 0.09);
+}
+
+html[data-theme="dark"] .site-header.is-scrolled {
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.45);
+}
+
+/* Smooth Archival Photo Hover Scale (Documentary Framing) */
+figure img,
+.founder-portrait-img {
+  transition: transform 420ms var(--ease-spring);
+}
+
+figure:hover img,
+.founder-portrait:hover .founder-portrait-img {
+  transform: scale(1.018);
+}
+
+/* Crisp iOS Focus & Tap Feedback */
+.btn:focus-visible,
+.filter-btn:focus-visible,
+.util-pill:focus-visible,
+.fight-action:focus-visible {
+  outline: 2.5px solid var(--red);
+  outline-offset: 3px;
+}
+
+
 
 
 
