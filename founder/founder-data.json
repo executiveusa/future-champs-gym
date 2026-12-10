@@ -1,11 +1,14 @@
 {
   "name": "Glenn Singleton Jr.",
-  "role": "Host. Boxing connector. Community advocate. Storyteller.",
-  "quote": null,
-  "portrait_url": null,
+  "role": "Founder & Host",
+  "quote": "I always grew up around boxing, especially since my pops was close with Muhammad Ali. It was always in my blood.",
+  "portrait_url": "/assets/founder/glenn-singleton-jr.jpg",
   "portrait_alt": "Portrait of Glenn Singleton Jr., founder of Future Champs in Seattle, Washington",
   "portrait_caption": "Glenn Singleton Jr., Founder & Host of Future Champs",
-  "bio_paragraphs": [],
-  "approved_by_founder": false,
-  "last_updated": "2026-12-01"
+  "bio_paragraphs": [
+    "I always grew up around boxing, especially since my pops was close with Muhammad Ali. It was always in my blood.",
+    "Seeing our youth these days, I want to start a program, Future Champs, to save kids from the streets and eventually go into the juvenile correctional center to install a boxing program that helps them reduce their time and have a future when they come out, like many boxers who came out of jail, like Bernard Hopkins."
+  ],
+  "approved_by_founder": true,
+  "last_updated": "2026-12-09"
 }
