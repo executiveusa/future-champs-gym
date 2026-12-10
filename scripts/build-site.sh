@@ -16,6 +16,9 @@ cp assets/future-champs-round8.svg dist/assets/future-champs-round8.svg
 if [ -d assets/founder ]; then
   cp -R assets/founder dist/assets/founder
 fi
+if [ -d assets/story ]; then
+  cp -R assets/story dist/assets/story
+fi
 
 for dir in blog watch fighters gyms-and-corners coaches founder our-story about get-involved; do
   cp -R "$dir" "dist/$dir"
