@@ -255,11 +255,13 @@
   </div>
 
   <div class="controls">
-    <button type="button" class="ctrl-btn" id="replay-btn">Replay (3.2s · 9:16)</button>
+    <button type="button" class="ctrl-btn" id="replay-btn">Replay with Bell (3.8s · 9:16)</button>
   </div>
+  <audio id="bell" preload="auto" src="./ring-bell.mp3" data-cue-sec="1.95"></audio>
 
   <script>
-    const DURATION = 3.2;
+    const DURATION = 3.8;
+    const BELL_CUE = 1.95;
     const clamp01 = v => Math.max(0, Math.min(1, v));
     const easeOutExpo = t => (t >= 1 ? 1 : 1 - Math.pow(2, -10 * t));
     const easeOutCubic = t => 1 - Math.pow(1 - t, 3);
@@ -272,6 +274,7 @@
     const pill = document.getElementById('pill');
     const url = document.getElementById('url');
     const tail = document.getElementById('tail');
+    const bell = document.getElementById('bell');
     const glintF = document.getElementById('glintF');
     const glintC = document.getElementById('glintC');
     const letters = [...document.querySelectorAll('.fc-letter')];
@@ -305,16 +308,19 @@
     }
 
     function renderAt(t) {
-      // 1. Arena spotlight & dust fade-in
+      // 1. Arena dust fade-in
       const spotIn = easeOutCubic(prog(t, 0.0, 0.7));
-      spotlight.style.opacity = String(spotIn);
+      if (spotlight) spotlight.style.opacity = String(spotIn);
       drawDust(t, spotIn);
 
-      // 2. Anamorphic crimson lens flare flash (0.04 -> 0.65s)
+      // 2. Anamorphic crimson lens flare flash (0.04 -> 0.65s) + subtle bell-strike pulse at 1.95s
       const fIn = easeOutExpo(prog(t, 0.04, 0.24));
       const fOut = 1 - easeOutCubic(prog(t, 0.28, 0.42));
-      flare.style.opacity = String(clamp01(fIn * fOut * 0.95));
-      flare.style.transform = `translateY(-50%) scaleX(${(fIn * 1.15).toFixed(4)})`;
+      const bFlashIn = easeOutExpo(prog(t, BELL_CUE, 0.08));
+      const bFlashOut = 1 - easeOutCubic(prog(t, BELL_CUE + 0.08, 0.35));
+      const flareOp = Math.max(clamp01(fIn * fOut * 0.95), clamp01(bFlashIn * bFlashOut * 0.65));
+      flare.style.opacity = String(flareOp);
+      flare.style.transform = `translateY(-50%) scaleX(${(Math.max(fIn, bFlashIn) * 1.15).toFixed(4)})`;
 
       // 3. Crimson ring-rope bar lock-in (0.08 -> 0.50s)
       const r = easeOutExpo(prog(t, 0.08, 0.44));
@@ -357,36 +363,56 @@
       url.style.opacity = String(up);
       url.style.transform = `translateY(${(16 * (1 - up)).toFixed(1)}px)`;
 
-      // 8. Broadcast fade-to-black tail (2.82 -> 3.20s)
-      const tp = easeOutCubic(prog(t, 2.82, 0.38));
+      // 8. Broadcast fade-to-black tail (3.38 -> 3.80s, after bell resonance rings out)
+      const tp = easeOutCubic(prog(t, 3.38, 0.42));
       tail.style.opacity = String(tp);
     }
 
     window.__setTime = renderAt;
     window.__DURATION = DURATION;
+    window.__BELL_CUE = BELL_CUE;
 
     let rafId = null;
     let startTs = null;
-    function playLoop() {
+    let bellFired = false;
+    function playLoop(withAudio = false) {
       if (rafId) cancelAnimationFrame(rafId);
       startTs = null;
+      bellFired = false;
+      if (bell) {
+        bell.pause();
+        bell.currentTime = 0;
+        if (withAudio) {
+          // Unlock audio on user gesture
+          bell.muted = true;
+          bell.play().then(() => { bell.pause(); bell.currentTime = 0; bell.muted = false; }).catch(() => {});
+        }
+      }
       function tick(now) {
         if (startTs === null) startTs = now;
         const t = (now - startTs) / 1000;
+        if (!bellFired && t >= BELL_CUE) {
+          bellFired = true;
+          if (bell) {
+            bell.muted = false;
+            bell.currentTime = 0;
+            bell.play().catch(() => {});
+          }
+        }
         if (t <= DURATION) {
           renderAt(t);
           rafId = requestAnimationFrame(tick);
         } else {
-          renderAt(2.2);
+          renderAt(2.3);
         }
       }
       rafId = requestAnimationFrame(tick);
     }
 
-    document.getElementById('replay-btn').addEventListener('click', playLoop);
+    document.getElementById('replay-btn').addEventListener('click', () => playLoop(true));
 
     if (!new URLSearchParams(window.location.search).has('render')) {
-      playLoop();
+      playLoop(false);
     } else {
       document.body.classList.add('render-mode');
       renderAt(0);
