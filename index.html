@@ -516,7 +516,7 @@
         return '<div class="drop-slot drop-slot--16x9"><img src="' + esc(imgUrl) + '" alt="' + esc(post.title) + '" loading="lazy"></div>';
       }
       const badge = isLead ? '<span class="drop-slot-badge drop-slot-badge--red">Lead Story Photo</span>' : '<span class="drop-slot-badge">Story Photo</span>';
-      const label = post.photo_label || (isLead ? 'Beginning Fighter or Gym Doorway Still' : 'Real Documentary Still for This Story');
+      const label = post.photo_label || (isLead ? 'Beginning Fighter or Gym Doorway Still' : 'Documentary Still for This Story');
       return '<div class="drop-slot drop-slot--16x9" role="img" aria-label="Story photo drop-in slot, 16:9">' +
         '<div class="drop-slot-head">' + badge + '<span class="drop-slot-ratio">16:9</span></div>' +
         '<div class="drop-slot-body"><span class="drop-slot-title">' + esc(label) + '</span>' +
