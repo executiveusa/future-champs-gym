@@ -2318,3 +2318,115 @@ body.drawer-open {
   }
 }
 
+/* ==========================================================================
+   OVAL / PILL BUTTONS & SMOOTH ROUNDED COMPONENTS (Zero Harsh Square Boxes)
+   ========================================================================== */
+:root {
+  --radius-pill: 9999px;
+  --radius-card: 20px;
+  --radius-media: 18px;
+  --radius-input: 14px;
+}
+
+/* Oval / Pill Buttons, Filter Pills, Nav Links & Badges */
+.btn,
+.filter-btn,
+.fight-action,
+.nav-toggle,
+.mobile-drawer-close,
+.cinema-controls button,
+.primary-nav a,
+.hero-stamp-red,
+.status-tag,
+.drop-slot-badge,
+.hero-slot-spec {
+  border-radius: var(--radius-pill);
+}
+
+.btn {
+  padding: 0 28px;
+}
+
+.btn:hover,
+.btn-primary:hover,
+.btn-light:hover,
+.section-ink .btn:hover,
+.section-ink .btn-light:hover,
+.hero-full .btn:hover,
+.hero-full .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(17, 24, 32, 0.16);
+}
+
+.filter-btn {
+  padding: 0 20px;
+}
+
+.fight-action {
+  padding: 0 22px;
+}
+
+.hero-stamp-red,
+.drop-slot-badge,
+.status-tag {
+  padding: 5px 14px;
+}
+
+/* Smooth Rounded Cards, Viewfinders, Drop-In Slots & Panels */
+.drop-slot,
+.hero-slot-box,
+.contact-frame,
+.doc-frame,
+.feature-lead,
+.editorial-panel,
+.gym-aside,
+.pillar-cell,
+.story-card,
+.coverage-item,
+.form-card,
+.corner-split {
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+.drop-slot::before,
+.drop-slot::after,
+.hero-full::before,
+.hero-full::after {
+  display: none;
+}
+
+.drop-slot {
+  border-radius: var(--radius-media);
+  padding: 20px 22px;
+}
+
+.drop-slot-head,
+.drop-slot-body {
+  padding-left: 0;
+}
+
+.fight-row--media {
+  border-radius: 16px;
+}
+
+/* Smooth Rounded Form Inputs & Checkboxes */
+.field input[type="text"],
+.field input[type="email"],
+.field select,
+.field textarea,
+.check-field {
+  border-radius: var(--radius-input);
+}
+
+.inline-optin .field input[type="email"] {
+  border-radius: var(--radius-pill);
+  padding: 12px 20px;
+}
+
+.mobile-drawer-panel {
+  border-top-left-radius: 24px;
+  border-bottom-left-radius: 24px;
+}
+
+
