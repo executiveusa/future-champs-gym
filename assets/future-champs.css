@@ -2429,4 +2429,181 @@ body.drawer-open {
   border-bottom-left-radius: 24px;
 }
 
+/* ==========================================================================
+   SOFTENED DAYLIGHT + PACIFIC NORTHWEST DARK MODE + EN/ES & THEME PILLS
+   ========================================================================== */
+:root {
+  --bg: #f4f6f7;
+  --bg-elevated: #e9edf0;
+  --bg-card: #ffffff;
+}
+
+.site-header,
+.site-footer,
+.hero-full-bottom,
+.fight-row,
+.filter-btn,
+.btn,
+.mobile-drawer-panel {
+  background: var(--bg);
+}
+
+.feature-lead,
+.editorial-panel,
+.pillar-cell,
+.story-card,
+.coverage-item,
+.form-card {
+  background: var(--bg-card);
+}
+
+/* Header & Drawer Pill Toggles (EN/ES + Dark/Light) */
+.util-toggles {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.util-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 9999px;
+  border: 1.5px solid var(--line);
+  background: var(--bg-card);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  touch-action: manipulation;
+  transition: background-color 140ms var(--ease-snap), color 140ms var(--ease-snap), border-color 140ms var(--ease-snap);
+}
+
+.util-pill:hover,
+.util-pill[aria-pressed="true"] {
+  background: var(--slate);
+  border-color: var(--slate);
+  color: #ffffff;
+}
+
+.mobile-drawer-toggles {
+  display: flex;
+  gap: 8px;
+}
+
+.mobile-drawer-toggles .util-pill {
+  flex: 1;
+  min-height: 44px;
+}
+
+@media (max-width: 960px) {
+  .header-actions .util-toggles {
+    display: none;
+  }
+}
+
+/* Pacific Northwest Dark Mode */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0e151b;
+  --bg-elevated: #152028;
+  --bg-card: #1a2730;
+  --ink: #f1f5f8;
+  --ink-soft: #c8d4dc;
+  --muted: #93a5b1;
+  --slate: #1c2c38;
+  --slate-soft: #263947;
+  --red: #e0242c;
+  --red-hover: #c81d25;
+  --line: rgba(241, 245, 248, 0.24);
+  --line-soft: rgba(241, 245, 248, 0.14);
+}
+
+html[data-theme="dark"] .brand-mark img,
+html[data-theme="dark"] .site-footer img {
+  filter: none;
+}
+
+html[data-theme="dark"] .site-header,
+html[data-theme="dark"] .site-footer,
+html[data-theme="dark"] .hero-full-bottom,
+html[data-theme="dark"] .mobile-drawer-panel {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .fight-row {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .fight-row:hover {
+  background: var(--bg-card);
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .drop-slot {
+  background-color: #16222b;
+  border-color: var(--line);
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+}
+
+html[data-theme="dark"] .drop-slot-title {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .btn,
+html[data-theme="dark"] .filter-btn,
+html[data-theme="dark"] .fight-action,
+html[data-theme="dark"] .util-pill {
+  background: var(--bg-card);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .btn-primary,
+html[data-theme="dark"] .btn-light,
+html[data-theme="dark"] .filter-btn[aria-pressed="true"] {
+  background: var(--red);
+  border-color: var(--red);
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .btn:hover,
+html[data-theme="dark"] .util-pill:hover,
+html[data-theme="dark"] .util-pill[aria-pressed="true"] {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #0e151b;
+}
+
+html[data-theme="dark"] .field input[type="text"],
+html[data-theme="dark"] .field input[type="email"],
+html[data-theme="dark"] .field select,
+html[data-theme="dark"] .field textarea,
+html[data-theme="dark"] .check-field {
+  background: #0e151b;
+  border-color: var(--line);
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .status-tag {
+  background: var(--bg-elevated);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .gym-aside {
+  background: var(--bg-card);
+  border-color: var(--line);
+}
+
+
 

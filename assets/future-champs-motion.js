@@ -275,4 +275,139 @@
       replay.hidden = false;
     }
   }
+
+  /* 6. Light / Dark Mode + English / Español Pill Toggles (All Pages) */
+  const ES_MAP = {
+    'The Corner': 'La Esquina',
+    'Watch': 'Ver',
+    'Gyms': 'Gimnasios',
+    'Founder': 'Fundador',
+    'About': 'Acerca de',
+    'Home': 'Inicio',
+    'Coaches': 'Entrenadores',
+    'Fighters': 'Peleadores',
+    'Menu': 'Menú',
+    'Close': 'Cerrar',
+    'Suggest a story': 'Sugerir historia',
+    'Every fighter starts somewhere.': 'Todo peleador empieza en algún lugar.',
+    'Beginning fighters, coaches, and independent Washington gyms.': 'Peleadores principiantes, entrenadores y gimnasios independientes de Washington.',
+    'Read The Corner': 'Leer La Esquina',
+    'Explore gyms': 'Ver gimnasios',
+    'Explore WA gyms': 'Ver gimnasios de WA',
+    'All': 'Todos',
+    'Start Here': 'Empieza Aquí',
+    'In Their Corner': 'En Su Esquina',
+    'The Work': 'El Trabajo',
+    'Ringside': 'Al Pie del Ring',
+    'Read story': 'Leer historia',
+    'All stories': 'Todas las historias',
+    'Read': 'Leer',
+    'Submit tip': 'Enviar idea',
+    'Open video desk': 'Ver videos',
+    'Washington Gyms': 'Gimnasios de Washington',
+    'All gyms & coaches': 'Todos los gimnasios y entrenadores',
+    'Profile': 'Perfil',
+    'About Glenn': 'Sobre Glenn',
+    'Our origin': 'Nuestro origen',
+    'Get the dispatch.': 'Recibe las historias.',
+    'New stories when they drop. 18+ only.': 'Nuevas historias cuando salgan. Solo mayores de 18.',
+    'Join': 'Unirme',
+    'Suggest a story or partner with us': 'Sugerir una historia o colaborar',
+    'Publication': 'Publicación',
+    'Organization': 'Organización',
+    'Our Story': 'Nuestra Historia',
+    'Social Purpose': 'Propósito Social',
+    'Work With Us': 'Colabora',
+    'Watch opening film': 'Ver video inicial',
+    'Seattle boxing stories and independent Washington gyms.': 'Historias de boxeo en Seattle y gimnasios independientes de Washington.',
+    'Why We Document the Beginning': 'Por Qué Documentamos el Comienzo',
+    'How We Protect Young Fighters on Camera': 'Cómo Protegemos a los Jóvenes Peleadores en Cámara',
+    'How Future Champs Works': 'Cómo Funciona Future Champs',
+    'Know a Gym or Coach?': '¿Conoces un Gimnasio o Entrenador?',
+    'First Cut (In Review)': 'Primer Corte (En Revisión)',
+    'Filmed in a Washington gym.': 'Filmado en un gimnasio de Washington.',
+    'Meet the coaches.': 'Conoce a los entrenadores.',
+    'About Future Champs.': 'Sobre Future Champs.',
+    'Work with Future Champs.': 'Colabora con Future Champs.',
+    'The TOJO Legacy.': 'El Legado TOJO.',
+    'Page not found.': 'Página no encontrada.',
+    'Thank you for reaching out.': 'Gracias por escribirnos.'
+  };
+
+  const applyTheme = theme => {
+    const t = theme === 'dark' ? 'dark' : 'light';
+    document.documentElement.dataset.theme = t;
+    document.querySelectorAll('[data-theme-toggle]').forEach(btn => {
+      btn.setAttribute('aria-pressed', String(t === 'dark'));
+      btn.textContent = t === 'dark' ? 'Light' : 'Dark';
+    });
+    try { localStorage.setItem('fc_theme', t); } catch (_) {}
+  };
+
+  const applyLang = lang => {
+    const l = lang === 'es' ? 'es' : 'en';
+    document.documentElement.lang = l;
+    const targets = document.querySelectorAll('a, button, h1, h2, h3, p, span');
+    targets.forEach(el => {
+      if (el.hasAttribute('data-theme-toggle') || el.hasAttribute('data-lang-toggle')) return;
+      if (el.children.length > 1) return;
+      const orig = el.dataset.enText || el.textContent.trim();
+      if (!el.dataset.enText && ES_MAP[orig]) {
+        el.dataset.enText = orig;
+      }
+      if (el.dataset.enText) {
+        el.textContent = l === 'es' ? ES_MAP[el.dataset.enText] : el.dataset.enText;
+      }
+    });
+    document.querySelectorAll('[data-lang-toggle]').forEach(btn => {
+      btn.setAttribute('aria-pressed', String(l === 'es'));
+      btn.textContent = l === 'es' ? 'EN' : 'ES';
+      btn.setAttribute('aria-label', l === 'es' ? 'Switch to English' : 'Cambiar a Español');
+    });
+    try { localStorage.setItem('fc_lang', l); } catch (_) {}
+  };
+
+  const makeToggles = className => {
+    const wrap = document.createElement('div');
+    wrap.className = className;
+    const langBtn = document.createElement('button');
+    langBtn.type = 'button';
+    langBtn.className = 'util-pill';
+    langBtn.setAttribute('data-lang-toggle', '');
+    langBtn.textContent = 'ES';
+
+    const themeBtn = document.createElement('button');
+    themeBtn.type = 'button';
+    themeBtn.className = 'util-pill';
+    themeBtn.setAttribute('data-theme-toggle', '');
+    themeBtn.textContent = 'Dark';
+
+    langBtn.addEventListener('click', () => {
+      applyLang(document.documentElement.lang === 'es' ? 'en' : 'es');
+    });
+    themeBtn.addEventListener('click', () => {
+      applyTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
+    });
+
+    wrap.append(langBtn, themeBtn);
+    return wrap;
+  };
+
+  const headerActions = document.querySelector('.header-actions');
+  if (headerActions) {
+    headerActions.prepend(makeToggles('util-toggles'));
+  }
+  const drawerFoot = document.querySelector('.mobile-drawer-foot');
+  if (drawerFoot) {
+    drawerFoot.prepend(makeToggles('mobile-drawer-toggles'));
+  }
+
+  let savedTheme = 'light';
+  let savedLang = 'en';
+  try {
+    savedTheme = localStorage.getItem('fc_theme') || 'light';
+    savedLang = localStorage.getItem('fc_lang') || 'en';
+  } catch (_) {}
+  applyTheme(savedTheme);
+  if (savedLang === 'es') applyLang('es');
 })();
