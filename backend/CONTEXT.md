@@ -13,6 +13,7 @@ Start with `../ICMR.yaml`, then `INSTINCT_ENTRY.md`, then the current route in `
 - Canonical footage: the Google Drive folder in `../ICMR.yaml`.
 - Public content: `../blog/` and `../index.html`.
 - Runtime sources: Hermes and Firstmate, installed later under `.runtime/`.
+- Cost control: `TOKEN_ECONOMIZER.md` (`microsoft/TokenEconomizer` setup for Hermes, Antigravity CLI, and Claude Code; local state stays in `~/.tokeneconomizer`, never committed).
 
 ## Outputs
 
