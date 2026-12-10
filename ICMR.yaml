@@ -10,6 +10,9 @@ form:
 source_of_truth:
   video: "https://drive.google.com/drive/folders/1G3MUd8wWztOefuJex32AFnMe46IyJpR_?usp=sharing"
   code: github
+  brand_kit: brand-kit/CONTEXT.md
+  brand_tokens: brand-kit/04_COLORS/tokens.json
+  brand_stage: 03_BRAND/CONTEXT.md
 roles:
   owner: Future_Champs
   site_owner: Glenn
