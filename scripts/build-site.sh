@@ -22,6 +22,9 @@ fi
 if [ -d assets/fonts ]; then
   cp -R assets/fonts dist/assets/fonts
 fi
+if [ -d assets/brand ]; then
+  cp -R assets/brand dist/assets/brand
+fi
 
 for dir in blog watch fighters gyms-and-corners coaches founder our-story about get-involved; do
   cp -R "$dir" "dist/$dir"

@@ -1,0 +1,23 @@
+:root {
+  --fc-mist: #f4f6f7;
+  --fc-overcast: #e9edf0;
+  --fc-card: #ffffff;
+  --fc-ink: #111820;
+  --fc-ink-soft: #2e3b46;
+  --fc-muted: #556470;
+  --fc-slate: #16222a;
+  --fc-evergreen: #182b24;
+  --fc-crimson: #c81d25;
+  --fc-radius-pill: 9999px;
+  --fc-radius-card: 20px;
+  --fc-radius-media: 18px;
+  --fc-ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+}
+[data-theme="dark"] {
+  --fc-mist: #0e151b;
+  --fc-overcast: #152028;
+  --fc-card: #1a2730;
+  --fc-ink: #f1f5f8;
+  --fc-ink-soft: #c8d4dc;
+  --fc-crimson: #e0242c;
+}
