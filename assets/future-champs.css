@@ -2443,7 +2443,7 @@ body.drawer-open {
 .hero-full-bottom,
 .fight-row,
 .filter-btn,
-.btn,
+.btn:not(.btn-primary):not(.btn-light),
 .mobile-drawer-panel {
   background: var(--bg);
 }

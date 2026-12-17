@@ -230,3 +230,17 @@ Every agent must append one entry on arrival and one exit note before leaving. N
 - **Verification:** `bash scripts/build-site.sh` + Playwright headless Chromium (`320px`, `390px`, `1440px`, 0px overflow, 0 em/en-dashes, 0 fake images).
 - **Rollback:** `git revert HEAD` or `scripts/build-coming-soon.sh`.
 - **Next Action:** Drop real approved documentary photos, Glenn's portrait/quote, and Anchor 001 video into the labeled JSON slots when ready.
+
+---
+## 2026-12-17 — Complete Cross-Platform Social Brand Kit, Boxing & Beignets Co-Brand Pack & `/events/` Route
+- **MODE:** BUILD + VERIFY
+- **Changes:**
+  - Completed cross-platform social kit in `brand-kit/`: added 5 vector social icon SVGs (`social-instagram.svg`, `social-tiktok.svg`, `social-facebook.svg`, `social-youtube.svg`, `social-x.svg`) to `02_ICONS/` (17 icons total), plus 11 banners/templates/IG highlight covers in `05_SOCIAL_AND_BROADCAST/` (Facebook cover `1640×924`, X header `1500×500`, LinkedIn banner `1584×396`, IG 4:5 feed template `1080×1350`, IG Story/Reel 9:16 `1080×1920`, TikTok cover safe-zone `1080×1920`, and 5 IG highlight covers `1080×1080`).
+  - Created `brand-kit/08_BOXING_AND_BEIGNETS/` co-brand pack bridging **Future Champs × Taste of Nawlins** (`boxing-and-beignets-lockup-{dark,light}.{svg,@4x.png}`, IG 4:5 flyer `1080×1350`, Story/TikTok 9:16 flyer `1080×1920`, Facebook Event cover `1920×1005`), updated `brand-kit/CONTEXT.md`, and repackaged `brand-kit/future-champs-brand-kit-v1.zip` (72 files).
+  - Added live `/events/` route (`events/index.html` + `events/events.json`) with honest TBA drop-in slot and clear brand boundary linking to `https://tasteofnawlins.netlify.app/`, wired into `scripts/build-site.sh`, `sitemap.xml`, and `index.html` (mobile drawer, Washington Gyms callout, footer).
+  - Fixed a site-wide light-mode CSS cascade bug in `assets/future-champs.css` (`.btn:not(.btn-primary):not(.btn-light)`) so crimson `.btn-primary` buttons retain full crimson fill + white text contrast on inner pages.
+- **Verification:** `bash scripts/build-site.sh` succeeded (zero private dirs in `dist/`); Playwright Chromium verified `/` and `/events/` at `320px`, `393px`, and `1440px` with `0px` overflow, `0` em/en-dashes, `0` broken images, `0` page errors, and crisp crimson CTA contrast.
+- **Risks/blockers:** Next Boxing & Beignets event date, host gym, and real event photo remain TBA drop-ins in `events/events.json`; custom DNS cutover to `FutureChampsGym.org` and Anchor 001 video approval remain owner-gated.
+- **Rollback:** `git revert HEAD` or `scripts/build-coming-soon.sh`.
+- **Next Action:** Drop the next confirmed Boxing & Beignets date, host Washington gym, and real event photo into `events/events.json` and publish to `main`.
+

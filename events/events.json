@@ -1,0 +1,15 @@
+[
+  {
+    "id": "boxing-and-beignets-next",
+    "title": "Boxing & Beignets",
+    "status": "tba",
+    "date_display": "Date TBA",
+    "time_display": "Time TBA",
+    "location": "Washington Gym TBA",
+    "host_gym": null,
+    "menu": ["Beignets", "Chicory coffee", "Red beans"],
+    "partner": "Taste of Nawlins",
+    "partner_url": "https://tasteofnawlins.netlify.app/",
+    "notes": "Fresh New Orleans beignets and chicory coffee by Taste of Nawlins alongside live interviews and gym spotlights with Future Champs."
+  }
+]

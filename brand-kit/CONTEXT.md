@@ -7,13 +7,14 @@ Canonical studio brand deliverables for **Future Champs** (Seattle · Pacific No
 | Folder | Contents | Primary Use |
 | --- | --- | --- |
 | `01_LOGOS/` | Round 8 Wordmarks (`ink`, `white`, `crimson` SVG + `@4x` PNG), FC Athletic Monograms (SVG + `1024px` PNG), Seattle & The Corner lockups (SVG), Official Athletic Seal (`fc-badge-seal.svg` + `1024px` PNG) | Web headers, print, apparel, press kits, video end-cards |
-| `02_ICONS/` | 12 custom `24×24` SVG icons (`2px` stroke, `round` caps/joins, `currentColor`) | UI, navigation, editorial tags, mobile buttons |
+| `02_ICONS/` | 17 custom `24×24` SVG icons (`2px` stroke, `round` caps/joins, `currentColor`): 12 boxing/editorial UI icons + 5 vector social platform icons (`social-instagram.svg`, `social-tiktok.svg`, `social-facebook.svg`, `social-youtube.svg`, `social-x.svg`) | UI, navigation, editorial tags, mobile buttons, social links |
 | `03_TYPOGRAPHY/` | `round8-four.otf` display font + `TYPOGRAPHY_SPEC.md` | Hero H1, Page H1, broadcast title cards |
 | `04_COLORS/` | `tokens.json` (W3C + print CMYK) + `tokens.css` (Light & Dark) | Figma import, CSS variables, print & motion palettes |
-| `05_SOCIAL_AND_BROADCAST/` | `og-share-1200x630.png`, `youtube-banner-2560x1440.png`, `avatar-profile-1080x1080.png`, transparent `lower-third-broadcast-1920x1080.png`, `broadcast-bug-watermark.{svg,png}` | Social profiles, OpenGraph cards, Premiere / DaVinci Resolve overlays |
+| `05_SOCIAL_AND_BROADCAST/` | `og-share-1200x630.png`, `youtube-banner-2560x1440.png`, `facebook-cover-1640x924.png`, `x-header-1500x500.png`, `linkedin-banner-1584x396.png`, `avatar-profile-1080x1080.png`, `instagram-feed-4x5-1080x1350.png`, `instagram-story-reel-9x16-1080x1920.png`, `tiktok-cover-safezone-1080x1920.png`, 5 IG Highlight covers (`1080×1080`), transparent `lower-third-broadcast-1920x1080.png`, `broadcast-bug-watermark.{svg,png}` | TikTok, Instagram, Facebook, YouTube, X, LinkedIn, OpenGraph, Premiere / DaVinci Resolve overlays |
 | `06_FAVICONS/` | `favicon.svg`, `favicon-32x32.png`, `apple-touch-icon-180x180.png`, `icon-512x512.png` | Browser tabs, iOS home screen bookmarks |
 | `07_MOTION/` | `shorts-wordmark-outro.html` (HyperFrames 9:16 · 60fps · 3.8s all-black outro), `vegas-fight-bell.wav` (open-source 44.1kHz stereo spun-brass bell), `generate_vegas_bell.py`, `README.md` | Standard end-card reveal + fight bell audio after every vertical Short |
-| `future-champs-brand-kit-v1.zip` | Complete packaged ZIP of all folders above | Client / partner / designer handoff |
+| `08_BOXING_AND_BEIGNETS/` | Co-brand lockups (`boxing-and-beignets-lockup-{dark,light}.{svg,@4x.png}`), IG 4:5 flyer (`1080×1350`), Story/TikTok 9:16 flyer (`1080×1920`), Facebook Event cover (`1920×1005`) | **Future Champs × Taste of Nawlins** recurring *Boxing & Beignets* pop-ups supporting local Washington gyms |
+| `future-champs-brand-kit-v1.zip` | Complete packaged ZIP of all 8 folders above | Client / partner / designer handoff |
 
 ## Non-Negotiable Brand Rules
 - **Wordmark:** Always use the pure vector `future-champs-round8.svg` / `01_LOGOS/fc-wordmark-*.svg`. Never distort, outline, or add drop shadows.
