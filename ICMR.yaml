@@ -9,6 +9,7 @@ form:
   - private_operations_backend
 source_of_truth:
   video: "https://drive.google.com/drive/folders/1G3MUd8wWztOefuJex32AFnMe46IyJpR_?usp=sharing"
+  video_barrons_boxing: "https://drive.google.com/drive/folders/1R7WQBPofgB8xEW4q42vG5RWg-6_2ndHd"
   code: github
   brand_kit: brand-kit/CONTEXT.md
   brand_tokens: brand-kit/04_COLORS/tokens.json
