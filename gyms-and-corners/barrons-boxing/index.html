@@ -12,6 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/future-champs.css">
   <script src="/assets/future-champs-motion.js" defer></script>
+  <script src="/assets/future-champs-watch.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -99,9 +100,18 @@
       </div>
     </section>
 
-    <section class="section section-elevated" data-reveal>
+    <section class="section section-elevated" data-reveal aria-labelledby="barrons-clips-heading">
       <div class="wrap">
-        <a class="text-link" href="/gyms-and-corners/">Back to all Washington gyms</a>
+        <div class="section-heading">
+          <h2 id="barrons-clips-heading">Films &amp; Clips</h2>
+          <p class="lead">Filmed at Barron's Boxing in Burlington, Washington.</p>
+        </div>
+        <div data-gym-watch="barrons-boxing" aria-live="polite">
+          <p class="fine">Barron's Boxing cuts filmed Dec 19, 2026 are in review and will publish here automatically once approved.</p>
+        </div>
+        <div class="actions" style="margin-top:24px;">
+          <a class="text-link" href="/gyms-and-corners/">Back to all Washington gyms</a>
+        </div>
       </div>
     </section>
   </main>

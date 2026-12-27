@@ -12,6 +12,7 @@ cp robots.txt dist/robots.txt
 cp sitemap.xml dist/sitemap.xml
 cp assets/future-champs.css dist/assets/future-champs.css
 cp assets/future-champs-motion.js dist/assets/future-champs-motion.js
+cp assets/future-champs-watch.js dist/assets/future-champs-watch.js
 cp assets/future-champs-round8.svg dist/assets/future-champs-round8.svg
 if [ -d assets/founder ]; then
   cp -R assets/founder dist/assets/founder
@@ -27,6 +28,9 @@ if [ -d assets/brand ]; then
 fi
 if [ -d assets/gyms ]; then
   cp -R assets/gyms dist/assets/gyms
+fi
+if [ -d assets/watch ]; then
+  cp -R assets/watch dist/assets/watch
 fi
 
 for dir in blog watch fighters gyms-and-corners coaches founder our-story events about get-involved; do

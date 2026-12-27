@@ -12,6 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/future-champs.css">
   <script src="/assets/future-champs-motion.js" defer></script>
+  <script src="/assets/future-champs-watch.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -98,25 +99,32 @@
       <div class="wrap">
         <div class="section-heading">
           <h2 id="watch-archive-heading">Videos &amp; Shorts</h2>
-          <p class="lead">Filter by topic.</p>
+          <p class="lead">Filter by topic or Washington gym.</p>
         </div>
-        <div class="filter-bar" role="group" aria-label="Filter videos by lane">
-          <button type="button" class="filter-btn" data-vlane="all" aria-pressed="true">All</button>
-          <button type="button" class="filter-btn" data-vlane="start-here" aria-pressed="false">Start Here</button>
-          <button type="button" class="filter-btn" data-vlane="in-their-corner" aria-pressed="false">In Their Corner</button>
-          <button type="button" class="filter-btn" data-vlane="the-work" aria-pressed="false">The Work</button>
-          <button type="button" class="filter-btn" data-vlane="ringside" aria-pressed="false">Ringside</button>
+        <div class="watch-filter-group">
+          <div class="filter-bar" role="group" aria-label="Filter videos by lane" style="margin:0;">
+            <button type="button" class="filter-btn" data-vlane="all" aria-pressed="true">All Topics</button>
+            <button type="button" class="filter-btn" data-vlane="start-here" aria-pressed="false">Start Here</button>
+            <button type="button" class="filter-btn" data-vlane="in-their-corner" aria-pressed="false">In Their Corner</button>
+            <button type="button" class="filter-btn" data-vlane="the-work" aria-pressed="false">The Work</button>
+            <button type="button" class="filter-btn" data-vlane="ringside" aria-pressed="false">Ringside</button>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter videos by gym" style="margin:0;">
+            <button type="button" class="filter-btn" data-vgym="all" aria-pressed="true">All Gyms</button>
+            <button type="button" class="filter-btn" data-vgym="barrons-boxing" aria-pressed="false">Barron's Boxing</button>
+            <button type="button" class="filter-btn" data-vgym="nomad-boxing-club" aria-pressed="false">Nomad Boxing Club</button>
+          </div>
         </div>
         <div id="watch-grid" class="watch-shelf" aria-live="polite">
           <article class="watch-anchor-card">
-            <div class="drop-slot drop-slot--dark drop-slot--16x9" role="img" aria-label="First cut video drop-in slot, 16:9">
+            <div class="drop-slot drop-slot--dark drop-slot--16x9" role="img" aria-label="First cut video slot, 16:9">
               <div class="drop-slot-head">
-                <span class="drop-slot-badge drop-slot-badge--red">Video Slot · In Review</span>
-                <span class="drop-slot-ratio">16:9 · 1:46</span>
+                <span class="drop-slot-badge drop-slot-badge--red">Video &middot; In Review</span>
+                <span class="drop-slot-ratio">16:9 &middot; 1:46</span>
               </div>
               <div class="drop-slot-body">
                 <span class="drop-slot-title">First Cut: Beginning Fighters</span>
-                <span class="drop-slot-meta">Drop in video_url + poster_url via watch/videos.json</span>
+                <span class="drop-slot-meta">Video in review</span>
               </div>
             </div>
             <h3>First Cut (In Review)</h3>
@@ -124,23 +132,23 @@
           </article>
           <div class="shorts-strip">
             <article class="short-card">
-              <div class="drop-slot drop-slot--dark drop-slot--9x16" role="img" aria-label="Short 01 video drop-in slot, 9:16">
+              <div class="drop-slot drop-slot--dark drop-slot--9x16" role="img" aria-label="Short 01 video slot, 9:16">
                 <div class="drop-slot-head"><span class="drop-slot-badge drop-slot-badge--red">Short 01</span><span class="drop-slot-ratio">9:16</span></div>
-                <div class="drop-slot-body"><span class="drop-slot-title">Why They Walked In</span><span class="drop-slot-meta">watch/videos.json</span></div>
+                <div class="drop-slot-body"><span class="drop-slot-title">Why They Walked In</span><span class="drop-slot-meta">Video in review</span></div>
               </div>
               <h4>Start Here Cut</h4>
             </article>
             <article class="short-card">
-              <div class="drop-slot drop-slot--dark drop-slot--9x16" role="img" aria-label="Short 02 video drop-in slot, 9:16">
+              <div class="drop-slot drop-slot--dark drop-slot--9x16" role="img" aria-label="Short 02 video slot, 9:16">
                 <div class="drop-slot-head"><span class="drop-slot-badge">Short 02</span><span class="drop-slot-ratio">9:16</span></div>
-                <div class="drop-slot-body"><span class="drop-slot-title">Coach Wrapping Hands</span><span class="drop-slot-meta">watch/videos.json</span></div>
+                <div class="drop-slot-body"><span class="drop-slot-title">Coach Wrapping Hands</span><span class="drop-slot-meta">Video in review</span></div>
               </div>
               <h4>In Their Corner</h4>
             </article>
             <article class="short-card">
-              <div class="drop-slot drop-slot--dark drop-slot--9x16" role="img" aria-label="Short 03 video drop-in slot, 9:16">
+              <div class="drop-slot drop-slot--dark drop-slot--9x16" role="img" aria-label="Short 03 video slot, 9:16">
                 <div class="drop-slot-head"><span class="drop-slot-badge">Short 03</span><span class="drop-slot-ratio">9:16</span></div>
-                <div class="drop-slot-body"><span class="drop-slot-title">Gym Floor Training</span><span class="drop-slot-meta">watch/videos.json</span></div>
+                <div class="drop-slot-body"><span class="drop-slot-title">Gym Floor Training</span><span class="drop-slot-meta">Video in review</span></div>
               </div>
               <h4>The Work Cut</h4>
             </article>
@@ -158,40 +166,5 @@
       </div>
     </div>
   </footer>
-
-  <script>
-  (() => {
-    const esc = v => String(v ?? '').replace(/[&<>'"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[c]));
-    let items = [];
-    let lane = 'all';
-    const render = () => {
-      const grid = document.getElementById('watch-grid');
-      if (!grid) return;
-      const pub = items.filter(x => x && x.status === 'published' && x.video_url);
-      const list = lane === 'all' ? pub : pub.filter(x => x.lane === lane);
-      if (!list.length) {
-        if (lane === 'all') return;
-        grid.innerHTML = '<p class="fine">No public films are released in this lane yet. Approved cuts will appear here automatically after rights and editorial sign-off.</p>';
-        return;
-      }
-      grid.innerHTML = list.map(v =>
-        '<article class="story-card">' +
-        '<div class="meta">' + esc(v.category || 'The Corner') + (v.duration ? ' | ' + esc(v.duration) : '') + '</div>' +
-        '<h3>' + esc(v.title) + '</h3>' +
-        '<p>' + esc(v.dek) + '</p>' +
-        '<div class="story-foot"><a class="btn btn-light" href="' + esc(v.video_url) + '" target="_blank" rel="noopener noreferrer">Watch film</a></div>' +
-        '</article>'
-      ).join('');
-    };
-    document.querySelectorAll('[data-vlane]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        lane = btn.dataset.vlane || 'all';
-        document.querySelectorAll('[data-vlane]').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
-        render();
-      });
-    });
-    fetch('/watch/videos.json').then(r => r.ok ? r.json() : []).then(d => { items = Array.isArray(d) ? d : []; render(); }).catch(() => {});
-  })();
-  </script>
 </body>
 </html>
