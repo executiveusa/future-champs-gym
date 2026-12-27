@@ -9,6 +9,9 @@ Canonical HTML-to-MP4 motion graphics and documentary finishing workflow for **F
 - **Canonical Footage Sources (Private on Drive — Never Commit Raw Video to Git):**
   - Nomad Boxing Club (Fists of Fury 2): `1G3MUd8wWztOefuJex32AFnMe46IyJpR_`
   - Barron's Boxing (New Footage): `1R7WQBPofgB8xEW4q42vG5RWg-6_2ndHd`
+- **Final Approved Clips Destinations (Inside `Glenn | Future Champs / 02 Edited Masters`):**
+  - `executiveusa/future-champs-gym`: `1mPgN0g0-qFJVVVe2XMzFo1vsxrQy7qX7` (https://drive.google.com/drive/folders/1mPgN0g0-qFJVVVe2XMzFo1vsxrQy7qX7)
+  - `executiveusa/barrons-boxing-workspace`: `1lWysWnQ9WkFG-c9GTFmo77haCmpbxNNR` (https://drive.google.com/drive/folders/1lWysWnQ9WkFG-c9GTFmo77haCmpbxNNR)
 
 ## Standard Render Specs
 | Format | Resolution | FPS | Codec / Audio | Standard Ending |
