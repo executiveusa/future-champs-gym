@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "bash scripts/build-coming-soon.sh",
-  "outputDirectory": "dist-preview",
+  "buildCommand": "bash scripts/build-site.sh",
+  "outputDirectory": "dist",
   "cleanUrls": true
 }
