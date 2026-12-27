@@ -235,3 +235,7 @@ A public release is done only when:
 - production deployment is verified after release.
 
 Anything less is not PRODUCTION VERIFIED.
+
+## Bilingual subtitles
+
+Any subtitle or caption work follows the skill at `.agents/skills/nomadic-bilingual-subtitles/SKILL.md` (English white on top, Mexican Spanish gold below).
