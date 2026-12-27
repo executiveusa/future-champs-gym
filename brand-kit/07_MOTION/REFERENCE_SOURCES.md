@@ -2,8 +2,12 @@
 
 Locked visual and motion reference library for **Future Champs** fight-night flyers, vertical Reels/Shorts, fighter matchup promos, and *Boxing & Beignets* event videos.
 
-## Locked Reference Site
+## Locked Reference Sites & Motion Repos
 - **PosterMyWall — Boxing Fight Templates:** https://www.postermywall.com/index.php/posters/search?s=boxing%20fight
+- **HeyGen HyperFrames CLI & Skills (`hyperframes`, `hyperframes-cli`, `reverse-any-video`):** https://github.com/heygen-com/hyperframes
+- **HyperFrames Community `duo` Foldable Rig:** https://github.com/heygen-com/hyperframes-community-skills/tree/master/skills/duo
+- **Vibe Engineering Skill Library (VM-Local):** `executiveusa/vibe-engineering` (`vibe-engineering`, `stop-slop`, `human-voice`)
+- **Barron's Boxing Sibling Workspace:** `executiveusa/barrons-boxing-workspace` (shared footage source: Drive `1R7WQBPofgB8xEW4q42vG5RWg-6_2ndHd`)
 
 ## Target Template Archetypes (Owner Queue)
 When the source `.mp4` / `.png` / `.webp` reference files are uploaded into the workspace or Drive, each archetype is stripped into a clean, **brand-locked HyperFrames template** where real fighter photos can be dropped in with zero redesign:
