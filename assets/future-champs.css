@@ -2448,6 +2448,32 @@ body.drawer-open {
   background: var(--bg);
 }
 
+.section-ink .btn:not(.btn-primary):not(.btn-light) {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.72);
+  color: #ffffff;
+}
+
+.section-ink .btn:not(.btn-primary):not(.btn-light):hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #111820;
+}
+
+.drop-slot.has-photo {
+  padding: 0;
+  border-style: solid;
+  overflow: hidden;
+}
+
+.drop-slot.has-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
 .feature-lead,
 .editorial-panel,
 .pillar-cell,

@@ -259,4 +259,15 @@ Every agent must append one entry on arrival and one exit note before leaving. N
 - **Rollback:** `git revert HEAD` or `scripts/build-coming-soon.sh`.
 - **Next Action:** Review both rendered MP4s; once approved, upload to Drive `02 Edited Masters` and/or cut matching Barron's Boxing branded versions for `executiveusa/barrons-boxing-workspace`.
 
-
+---
+## 2026-12-27 — Barron's Boxing Public Section & Production-Readiness Polish
+- **MODE:** BUILD -> VERIFY -> RELEASE
+- **Changes:**
+  - Added web-optimized Barron's Boxing public assets in `assets/gyms/barrons/` (`coach-doc-ring.jpg`, `barrons-wordmark-red.svg`, `barrons-wordmark-white.svg`) and updated `scripts/build-site.sh` to bundle `assets/gyms/` into `dist/assets/gyms/`.
+  - Completed the Barron's Boxing section across `index.html`, `gyms-and-corners/index.html`, `gyms-and-corners/barrons-boxing/index.html`, and `gyms-and-corners/gyms.json` with Coach Sylvester "Doc" Barron's real ring portrait, vectorized Barron's SVG wordmark, verified Burlington facts, `Filmed Dec 19, 2026 (in review)` interview status, and `/events/` (*Boxing & Beignets*) link.
+  - Fixed `.section-ink .btn:not(.btn-primary):not(.btn-light)` contrast in `assets/future-champs.css` so Glenn's `Our origin` button is crisp white-outlined on the dark evergreen band, and added `.drop-slot.has-photo` rules for edge-to-edge documentary photography.
+  - Removed the decorative `.boxing-ticker` below the hero and replaced public developer `.json` strings (`blog/posts.json`, `watch/videos.json`) in `index.html` with clean editorial status labels (`Photo pending review`, `Video in review`, `Open for verified stories`).
+- **Verification:** `bash scripts/build-site.sh` passed (zero private dirs in `dist/`); Playwright headless Chromium verified `/`, `/gyms-and-corners/`, `/gyms-and-corners/barrons-boxing/`, and `/events/` across `320px`, `393px`, and `1440px` (`0px` overflow, `0` em/en-dashes, `0` `.json` leaks, `0` page errors) plus full-page desktop & mobile visual inspection.
+- **Risks/blockers:** Coach Doc & youth sparring video cuts remain approval-gated in private Google Drive review; custom DNS cutover to `FutureChampsGym.org` and next confirmed *Boxing & Beignets* event date remain pending owner sign-off.
+- **Rollback:** `git revert HEAD` or `scripts/build-coming-soon.sh`.
+- **Next Action:** Owner approves final Coach Doc video cut(s) in Drive `Review Previews — Work In Progress` to publish into `/watch/videos.json` and confirms the next *Boxing & Beignets* date for `/events/events.json`.

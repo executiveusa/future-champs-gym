@@ -1,11 +1,10 @@
 # Future Champs Project State
 
-**As of:** 2026-12-04  
-**Mode:** Bright Editorial Daylight v3.0 (Production Live)  
+**As of:** 2026-12-27  
+**Mode:** Pacific Northwest Daylight + Dark Mode (Production Live)  
 **Classification:** SELL + USE  
-**Release state:** PRODUCTION VERIFIED  
-**Production publication:** verified live on `https://futurechamps.netlify.app/` (27/27 routes & assets HTTP 200; 3/3 private paths HTTP 404; commit `1fe2785`)  
-**Primary domain:** FutureChampsGym.org (custom DNS cutover pending)
+**Release state:** READY FOR PREVIEW (updating to PRODUCTION VERIFIED after live Netlify smoke check)  
+**Production publication:** `https://futurechamps.netlify.app/` (primary domain `FutureChampsGym.org`, custom DNS cutover pending)
 
 ## Current objective
 
