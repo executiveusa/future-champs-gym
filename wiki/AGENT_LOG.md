@@ -244,3 +244,19 @@ Every agent must append one entry on arrival and one exit note before leaving. N
 - **Rollback:** `git revert HEAD` or `scripts/build-coming-soon.sh`.
 - **Next Action:** Drop the next confirmed Boxing & Beignets date, host Washington gym, and real event photo into `events/events.json` and publish to `main`.
 
+---
+## 2026-12-26 — HyperFrames + Duo + Vibe Engineering Pipeline Lock-In & First Barron's Boxing Review Cuts
+- **MODE:** PLAN -> BUILD -> VERIFY
+- **Changes:**
+  - Locked `New Footage Barron's Boxing` (`1R7WQBPofgB8xEW4q42vG5RWg-6_2ndHd`, 102 Drive items = 74 unique videos + 6 unique camera photos) in `ICMR.yaml` (`source_of_truth.video_barrons_boxing`) and cataloged in `content-studio/barrons-boxing-intake.md`.
+  - Installed local VM skills (`hyperframes`, `hyperframes-cli`, `reverse-any-video`, `duo`, `vibe-engineering`, `stop-slop`, `human-voice`) and verified `npx hyperframes@0.10.75`. Kept Drive's copyrighted `the-12-manifesto` private and out of public Git.
+  - Added `brand-kit/07_MOTION/HYPERFRAMES_PIPELINE.md`, updated `brand-kit/07_MOTION/REFERENCE_SOURCES.md` and `brand-kit/CONTEXT.md` (linking `executiveusa/barrons-boxing-workspace` as shared-footage partner repo).
+  - Transcribed Coach Doc (`VID_20261219_153711116.mp4`) with `faster-whisper` and rendered two private review MP4s in artifacts:
+    1. `FutureChamps_CoachDoc_UpNorth_9x16_Review.mp4` (`1080×1920 @ 30fps`, `34.85s`, `-17.1 LUFS / -2.1 dBTP`, ring sparring B-roll, verbatim captions, all-black Round 8 outro + Las Vegas fight bell).
+    2. `FutureChamps_Duo_BarronsBoxing_Review.mp4` (`1448×1086 @ 30fps`, `10.00s`, rendered via `npx hyperframes@0.10.75 render` using locked `duo` foldable-phone rig).
+- **Verification:** `bash scripts/build-site.sh` passed (zero private dirs in `dist/`); `ffprobe`, EBU R128 loudness check, and `3×3` visual QA contact sheets verified both review MP4s.
+- **Risks/blockers:** Both review MP4s remain private/approval-gated pending Coach Doc & Glenn sign-off; local git commits (`fa9255a`, `71867a7`, `1903838`, `686183d`) await GitHub token reconnect to push to `origin/main`; PRs `#26` and `#23` on GitHub are superseded by `main` and can be closed.
+- **Rollback:** `git revert HEAD` or `scripts/build-coming-soon.sh`.
+- **Next Action:** Review both rendered MP4s; once approved, upload to Drive `02 Edited Masters` and/or cut matching Barron's Boxing branded versions for `executiveusa/barrons-boxing-workspace`.
+
+
