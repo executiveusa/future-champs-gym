@@ -16,6 +16,38 @@
     "status": "published"
   },
   {
+    "id": "barrons-coach-doc-rematch",
+    "title": "Coach Doc: Bout Seven Rematch",
+    "dek": "Ringside before intermission with Sylvester \"Doc\" Barron ahead of a rematch fight.",
+    "lane": "ringside",
+    "category": "Ringside",
+    "gym": "barrons-boxing",
+    "gym_name": "Barron's Boxing",
+    "format": "short",
+    "duration": "0:28",
+    "bilingual": true,
+    "video_url": "/assets/watch/barrons-coach-doc-rematch-9x16.mp4",
+    "poster_url": "/assets/watch/barrons-coach-doc-rematch-poster.jpg",
+    "captions_url": null,
+    "status": "published"
+  },
+  {
+    "id": "nomad-gym-floor-ringside",
+    "title": "Nomad Boxing Club: The Work & Ringside",
+    "dek": "Inside the gym floor and ringside with Nomad Boxing Club in Seattle. Full Coach Manny Dunham interview coming soon.",
+    "lane": "the-work",
+    "category": "The Work",
+    "gym": "nomad-boxing-club",
+    "gym_name": "Nomad Boxing Club",
+    "format": "short",
+    "duration": "0:23",
+    "bilingual": true,
+    "video_url": "/assets/watch/nomad-gym-floor-ringside-9x16.mp4",
+    "poster_url": "/assets/watch/nomad-gym-floor-ringside-poster.jpg",
+    "captions_url": null,
+    "status": "published"
+  },
+  {
     "id": "anchor-001",
     "title": "Anchor 001 - Beginning Fighter Story (In Review)",
     "dek": "First recorded beginning-fighter conversation from the canonical archive. Held until subject identity, guardian permission, captions, and Glenn's editorial sign-off are complete.",

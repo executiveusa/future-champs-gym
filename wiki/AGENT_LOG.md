@@ -271,3 +271,20 @@ Every agent must append one entry on arrival and one exit note before leaving. N
 - **Risks/blockers:** Coach Doc & youth sparring video cuts remain approval-gated in private Google Drive review; `FutureChampsGym.org` DNS cutover to Vercel and next confirmed *Boxing & Beignets* event date remain pending owner sign-off.
 - **Rollback:** `git revert HEAD` or `scripts/build-coming-soon.sh`.
 - **Next Action:** Point `FutureChampsGym.org` DNS to Vercel (or update Netlify to `main`), approve final Coach Doc video cut(s) in Drive for `/watch/videos.json`, and confirm the next *Boxing & Beignets* date for `/events/events.json`.
+
+---
+## 2026-12-28 — Live Production Video System + Barron's (#1 & #2) & Nomad (#1) Bilingual Clips
+- **MODE:** BUILD -> VERIFY -> RELEASE
+- **Changes:**
+  - Created shared video shelf renderer (`assets/future-champs-watch.js`) + CSS frames and wired it into `/`, `/watch/` (with Topic + Gym filters), `/gyms-and-corners/barrons-boxing/`, and `/gyms-and-corners/nomad-boxing-club/`.
+  - Locked owner default video standard: **all Future Champs videos use the all-black Round 8 wordmark + Las Vegas fight bell outro (`brand-kit/07_MOTION/shorts-wordmark-outro.html` + `vegas-fight-bell.wav`) and NOMADIC bilingual subtitles (white EN on top, gold Mexico City ES below).**
+  - Published 3 bilingual 9:16 clips into `watch/videos.json` and `assets/watch/`:
+    1. `barrons-coach-doc-up-north` (`Barron's Boxing`, `0:35`, EN + ES-MX)
+    2. `barrons-coach-doc-rematch` (`Barron's Boxing`, `0:28`, EN + ES-MX)
+    3. `nomad-gym-floor-ringside` (`Nomad Boxing Club`, `0:23`, EN + ES-MX)
+  - Updated Nomad Boxing Club pages (`/`, `/gyms-and-corners/`, `/gyms-and-corners/nomad-boxing-club/`) to show the live clip and `Coach Manny Dunham interview coming soon`.
+  - Archived 1080×1920 masters to Drive `Final Approved Clips — future-champs-gym` (`1mPgN0g0-qFJVVVe2XMzFo1vsxrQy7qX7`).
+- **Verification:** `bash scripts/build-site.sh` passed; Playwright Chromium verified `/`, `/watch/`, and `/gyms-and-corners/barrons-boxing/`; poster & subtitle frames visually inspected; live `HTTP 200` checks run on `https://future-champs-gym.vercel.app/`.
+- **Rollback:** `git revert HEAD` or set `status: "hold"` on any entry in `watch/videos.json`.
+- **Next Action:** Complete `FutureChampsGym.org` DNS cutover in Hostinger → Vercel and film/upload Coach Manny Dunham's full interview when ready.
+
