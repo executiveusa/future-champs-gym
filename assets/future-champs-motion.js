@@ -577,4 +577,24 @@
     window.addEventListener('scroll', syncScroll, { passive: true });
     syncScroll();
   }
+
+  // Responsive Hero Video (Desktop 16:9 vs Mobile 9:16)
+  const heroVid = document.querySelector('[data-hero-video]');
+  if (heroVid) {
+    const mq = window.matchMedia('(max-width: 768px)');
+    const syncHeroVideo = () => {
+      const mobile = mq.matches;
+      const targetSrc = mobile ? heroVid.dataset.srcMobile : heroVid.dataset.srcDesktop;
+      const targetPoster = mobile ? heroVid.dataset.posterMobile : heroVid.dataset.posterDesktop;
+      const srcEl = heroVid.querySelector('source');
+      if (targetPoster) heroVid.setAttribute('poster', targetPoster);
+      if (srcEl && targetSrc && srcEl.getAttribute('src') !== targetSrc) {
+        srcEl.setAttribute('src', targetSrc);
+        heroVid.load();
+        heroVid.play().catch(() => {});
+      }
+    };
+    syncHeroVideo();
+    if (mq.addEventListener) mq.addEventListener('change', syncHeroVideo);
+  }
 })();

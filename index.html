@@ -102,9 +102,14 @@
     </div>
 
     <main id="main">
-      <!-- Section 1: Full-Page Hero (100svh - 68px) with Live 18s Documentary Mashup -->
+      <!-- Section 1: Full-Page Hero (100svh - 68px) with Dedicated Desktop 16:9 & Mobile 9:16 Mashup -->
       <section class="hero-full hero-full--video" aria-labelledby="hero-heading">
-        <video class="hero-bg-video" autoplay muted loop playsinline preload="metadata" poster="/assets/watch/future-champs-hero-mashup-poster.jpg" aria-hidden="true">
+        <video class="hero-bg-video" data-hero-video autoplay muted loop playsinline preload="metadata"
+               data-src-desktop="/assets/watch/future-champs-hero-mashup-16x9.mp4"
+               data-poster-desktop="/assets/watch/future-champs-hero-mashup-poster.jpg"
+               data-src-mobile="/assets/watch/future-champs-hero-mashup-9x16.mp4"
+               data-poster-mobile="/assets/watch/future-champs-hero-mashup-9x16-poster.jpg"
+               poster="/assets/watch/future-champs-hero-mashup-poster.jpg" aria-hidden="true">
           <source src="/assets/watch/future-champs-hero-mashup-16x9.mp4" type="video/mp4">
         </video>
         <div class="hero-bg-scrim" aria-hidden="true"></div>

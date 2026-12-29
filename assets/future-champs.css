@@ -2988,8 +2988,18 @@ figure:hover img,
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 22%;
   z-index: 0;
   pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .hero-full--video {
+    min-height: calc(100svh - 64px);
+  }
+  .hero-bg-video {
+    object-position: center 18%;
+  }
 }
 
 .hero-bg-scrim {
