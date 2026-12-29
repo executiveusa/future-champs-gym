@@ -97,33 +97,17 @@
     const anchor = pub.find(x => x.format === 'anchor') || null;
     const shorts = pub.filter(x => x.format === 'short').slice(0, 3);
 
-    const anchorHtml = anchor
-      ? renderAnchorCard(anchor)
-      : '<article class="watch-anchor-card">' +
-        '<div class="drop-slot drop-slot--dark drop-slot--16x9" role="img" aria-label="First cut video slot, 16:9">' +
-        '<div class="drop-slot-head"><span class="drop-slot-badge drop-slot-badge--red">' +
-        (isEs() ? 'Video &middot; En Revisión' : 'Video &middot; In Review') + '</span><span class="drop-slot-ratio">16:9</span></div>' +
-        '<div class="drop-slot-body"><span class="drop-slot-title">' +
-        (isEs() ? 'Primer Corte: Peleadores Principiantes' : 'First Cut: Beginning Fighters') + '</span><span class="drop-slot-meta">' +
-        (isEs() ? 'Video en revisión' : 'Video in review') + '</span></div></div>' +
-        '<h3>' + (isEs() ? 'Primer Corte (En Revisión)' : 'First Cut (In Review)') + '</h3>' +
-        '<p class="body-copy">' + (isEs() ? 'Filmado en un gimnasio de Washington.' : 'Filmed in a Washington gym.') + '</p></article>';
-
-    const fallbacks = [
-      ['01', 'Why They Walked In', 'Start Here Cut'],
-      ['02', 'Coach Wrapping Hands', 'In Their Corner'],
-      ['03', 'Gym Floor Training', 'The Work Cut']
-    ];
-    const shortCards = [];
-    for (let i = 0; i < 3; i++) {
-      if (shorts[i]) shortCards.push(renderShortCard(shorts[i]));
-      else shortCards.push(renderPlaceholderShort(fallbacks[i][0], fallbacks[i][1], fallbacks[i][2]));
+    if (anchor) {
+      grid.className = 'watch-shelf';
+      grid.innerHTML = renderAnchorCard(anchor) +
+        '<div><span class="meta" style="display:block;margin-bottom:12px;">' +
+        (isEs() ? 'Cortos Verticales' : 'Vertical Shorts') + '</span>' +
+        '<div class="shorts-strip">' + shorts.map(renderShortCard).join('') + '</div></div>';
+      return;
     }
 
-    grid.innerHTML = anchorHtml +
-      '<div><span class="meta" style="display:block;margin-bottom:12px;">' +
-      (isEs() ? 'Cortos Verticales' : 'Vertical Shorts') + '</span>' +
-      '<div class="shorts-strip">' + shortCards.join('') + '</div></div>';
+    grid.className = 'shorts-strip shorts-strip--wide';
+    grid.innerHTML = shorts.map(renderShortCard).join('');
   }
 
   function renderWatchDesk(items) {

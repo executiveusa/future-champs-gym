@@ -288,3 +288,16 @@ Every agent must append one entry on arrival and one exit note before leaving. N
 - **Rollback:** `git revert HEAD` or set `status: "hold"` on any entry in `watch/videos.json`.
 - **Next Action:** Complete `FutureChampsGym.org` DNS cutover in Hostinger → Vercel and film/upload Coach Manny Dunham's full interview when ready.
 
+---
+## 2026-12-29 — Full-Site Real Imagery & Zero-Placeholder Sweep + Sharpened 1080p Hero v5
+- **MODE:** PLAN -> BUILD -> VERIFY -> RELEASE
+- **Changes:**
+  - Expanded full-site Mexico City Spanish (`ES`) + English (`EN`) translations in `assets/future-champs-motion.js`, `assets/future-champs-watch.js`, and `watch/videos.json`.
+  - Upgraded homepage hero to dedicated **Full HD 1080p** 27.3s all-fighter loops (`1920×1080` Desktop/Tablet + `1080×1920` Mobile, Lanczos + broadcast unsharp + 12MP Ken Burns fighter stills, zero Doc/Glenn) inside `.hero-media-stage` cleanly above the headline bar.
+  - Added 5 real verified documentary & brand images in `assets/editorial/` (`ring-sparring-wide.jpg`, `coach-wrapping-hands.jpg`, `fighter-agility-ladder.jpg`, `holy-hitterz-gym.jpg`, `boxing-and-beignets-cover.jpg`) and wired them across `/`, `/blog/`, `/about/`, `/events/`, and `/fighters/`.
+  - Wired Coach Doc's real ring photo on `/coaches/`, removed the empty 16:9 `First Cut (In Review)` box on `/` and `/watch/`, and set clean **"Coming soon"** labels for Summers Boxing Club & Nomad Boxing Club portraits where we do not yet have their own gym/coach photos (zero borrowed images).
+  - Removed 100% of remaining `"Drop in..."`, `"Photo Drop-In Slot"`, `"Event Photo Slot"`, `"Verified Fighter Slot"`, `"Replace with approved"`, and `.json` developer copy across all public HTML pages.
+- **Verification:** `bash scripts/build-site.sh` passed; zero-placeholder grep returned 0 matches; Playwright headless Chromium verified 18/18 route×viewport checks across all 9 updated routes (`393px` & `1440px`, `0px` overflow, `0` broken images, `0` JS errors, `0` em/en-dashes); visual screenshots inspected for `/`, `/coaches/`, `/events/`, and `/fighters/`.
+- **Rollback:** `git revert HEAD` or `scripts/build-coming-soon.sh`.
+- **Next Action:** Flip `FutureChampsGym.org` DNS `A` & `CNAME` records in Hostinger to Vercel/Netlify and drop in Coach Bret Summers & Coach Manny Dunham portraits when filmed.
+

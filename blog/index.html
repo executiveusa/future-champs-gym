@@ -195,13 +195,8 @@
         const cat = String(post.category || 'The Corner').replaceAll('-', ' ');
         const dateStr = post.published_at ? fmtDate(post.published_at) : '';
         const mins = post.reading_time_minutes ? post.reading_time_minutes + ' min read' : 'Editorial dispatch';
-        const imgUrl = post.image_url || (post.metadata && post.metadata.image_url) || '';
-        const slot = imgUrl
-          ? '<div class="drop-slot drop-slot--16x9"><img src="' + esc(imgUrl) + '" alt="' + esc(post.title) + '" loading="lazy"></div>'
-          : '<div class="drop-slot drop-slot--16x9" role="img" aria-label="Story photo drop-in slot, 16:9">' +
-            '<div class="drop-slot-head"><span class="drop-slot-badge">Story Photo</span><span class="drop-slot-ratio">16:9</span></div>' +
-            '<div class="drop-slot-body"><span class="drop-slot-title">Documentary Still for This Story</span>' +
-            '<span class="drop-slot-meta">Drop in image_url via blog/posts.json</span></div></div>';
+        const imgUrl = post.image_url || (post.metadata && post.metadata.image_url) || '/assets/editorial/holy-hitterz-gym.jpg';
+        const slot = '<div class="drop-slot drop-slot--16x9 has-photo"><img src="' + esc(imgUrl) + '" alt="' + esc(post.title) + '" loading="lazy"></div>';
         return '<article class="news-card">' +
           slot +
           '<div class="news-kicker"><span class="lane-tag">' + esc(cat) + '</span>' + (dateStr ? '<span class="date-tag">' + esc(dateStr) + '</span>' : '') + '</div>' +

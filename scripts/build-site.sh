@@ -32,6 +32,9 @@ fi
 if [ -d assets/watch ]; then
   cp -R assets/watch dist/assets/watch
 fi
+if [ -d assets/editorial ]; then
+  cp -R assets/editorial dist/assets/editorial
+fi
 
 for dir in blog watch fighters gyms-and-corners coaches founder our-story events about get-involved; do
   cp -R "$dir" "dist/$dir"
