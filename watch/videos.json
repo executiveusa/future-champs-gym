@@ -2,7 +2,9 @@
   {
     "id": "barrons-coach-doc-up-north",
     "title": "Coach Doc on Multi-Gym Sparring Up North",
+    "title_es": "Coach Doc sobre el sparring entre gimnasios al norte",
     "dek": "Sylvester \"Doc\" Barron on bringing gyms from across northern Washington into Burlington so fighters get real ring work.",
+    "dek_es": "Sylvester \"Doc\" Barron habla de reunir gimnasios del norte de Washington en Burlington para que los peleadores tengan fogueo real en el ring.",
     "lane": "in-their-corner",
     "category": "In Their Corner",
     "gym": "barrons-boxing",
@@ -18,7 +20,9 @@
   {
     "id": "barrons-coach-doc-rematch",
     "title": "Coach Doc: Bout Seven Rematch",
+    "title_es": "Coach Doc: Revancha en la pelea siete",
     "dek": "Ringside before intermission with Sylvester \"Doc\" Barron ahead of a rematch fight.",
+    "dek_es": "Al pie del ring antes del intermedio con Sylvester \"Doc\" Barron rumbo a una pelea de revancha.",
     "lane": "ringside",
     "category": "Ringside",
     "gym": "barrons-boxing",
@@ -34,7 +38,9 @@
   {
     "id": "nomad-gym-floor-ringside",
     "title": "Nomad Boxing Club: The Work & Ringside",
+    "title_es": "Nomad Boxing Club: El Trabajo y Al Pie del Ring",
     "dek": "Inside the gym floor and ringside with Nomad Boxing Club in Seattle. Full Coach Manny Dunham interview coming soon.",
+    "dek_es": "Dentro del gimnasio y al pie del ring con Nomad Boxing Club en Seattle. Entrevista completa con Coach Manny Dunham próximamente.",
     "lane": "the-work",
     "category": "The Work",
     "gym": "nomad-boxing-club",
@@ -50,7 +56,9 @@
   {
     "id": "anchor-001",
     "title": "Anchor 001 - Beginning Fighter Story (In Review)",
+    "title_es": "Corte Principal 001 - Historia de Peleador Principiante (En Revisión)",
     "dek": "First recorded beginning-fighter conversation from the canonical archive. Held until subject identity, guardian permission, captions, and Glenn's editorial sign-off are complete.",
+    "dek_es": "Primera conversación grabada con peleadores principiantes. En revisión de permisos y aprobación editorial.",
     "lane": "start-here",
     "category": "Start Here",
     "gym": "nomad-boxing-club",
