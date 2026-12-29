@@ -102,8 +102,12 @@
     </div>
 
     <main id="main">
-      <!-- Section 1: Full-Page Hero (100svh - 68px) with Labeled Hero Drop-In Slot -->
-      <section class="hero-full" aria-labelledby="hero-heading">
+      <!-- Section 1: Full-Page Hero (100svh - 68px) with Live 18s Documentary Mashup -->
+      <section class="hero-full hero-full--video" aria-labelledby="hero-heading">
+        <video class="hero-bg-video" autoplay muted loop playsinline preload="metadata" poster="/assets/watch/future-champs-hero-mashup-poster.jpg" aria-hidden="true">
+          <source src="/assets/watch/future-champs-hero-mashup-16x9.mp4" type="video/mp4">
+        </video>
+        <div class="hero-bg-scrim" aria-hidden="true"></div>
         <div class="hero-full-top">
           <div class="wrap hero-full-top-inner">
             <div class="hero-stamp">
@@ -112,15 +116,7 @@
           </div>
         </div>
 
-        <div class="hero-slot-center">
-          <div class="wrap">
-            <div class="hero-slot-box" role="note" aria-label="Drop-in hero photo or video placeholder">
-              <span class="slot-kicker">Hero Photo or Video · 16:9 Full-Bleed</span>
-              <span class="slot-label">Seattle Gym Floor, Coach Wrapping Hands, or Beginning Fighter</span>
-              <span class="slot-file">Drop in approved documentary still or silent MP4 background loop</span>
-            </div>
-          </div>
-        </div>
+        <div class="hero-slot-center" aria-hidden="true"></div>
 
         <div class="hero-full-bottom">
           <div class="wrap hero-full-grid">
